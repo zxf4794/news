@@ -3,6 +3,8 @@
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>科技信息跟踪 · 每日简报</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#fff9f2;color:#40374f;font:16px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}main{max-width:1080px;margin:auto;padding:30px 24px 60px}header{position:relative;overflow:hidden;border:2px solid #e7d9f4;border-radius:30px;background:linear-gradient(115deg,#f2e6ff,#ffe9ed 62%,#fff1d9);padding:32px 36px;display:flex;align-items:center;justify-content:space-between;gap:12px}.eyebrow{font-size:12px;font-weight:700;letter-spacing:2px;color:#775391}h1{font-size:clamp(30px,5vw,48px);margin:4px 0;color:#49355d;line-height:1.3}p{margin:6px 0}.sub{color:#66536e}.mascot{width:180px;max-width:28%;flex-shrink:0}.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:22px 0}button,select,input{font:inherit;color:inherit;border:1px solid #ddcfe2;background:#fff;border-radius:18px;padding:8px 15px}button{cursor:pointer}button.active{background:#70518d;color:white;border-color:#70518d}input{flex:1;min-width:140px}h2{font-size:24px;margin:20px 0 8px;color:#49355d}.note,small{color:#71667d;font-size:14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:16px;margin-top:16px}.card{background:#fff;border:1px solid #e9dfe9;border-radius:22px;padding:20px;box-shadow:0 4px 0 #efe4eb;display:flex;flex-direction:column;align-items:flex-start}.card h3{font-size:20px;line-height:1.4;margin:12px 0 3px}.card p{color:#594e62;margin:8px 0 14px}.tag{font-size:13px;font-weight:600;border-radius:20px;padding:3px 12px;background:#eee1ff;color:#634285}.tag[data-cat="PS5"]{background:#dfeaff;color:#315a91}.tag[data-cat="Switch"]{background:#ffe0e6;color:#913d56}.tag[data-cat="PC"]{background:#dcf4e8;color:#28654b}.tag[data-cat="破解与社区"]{background:#ffedcf;color:#78531e}a{color:#67448b;text-underline-offset:3px} .card a{margin-top:auto;font-weight:600}footer{margin-top:32px;color:#71667d;font-size:13px;border-top:1px solid #e8dce4;padding-top:15px}.empty{padding:24px;background:white;border-radius:18px}[hidden]{display:none!important}@media(max-width:520px){main{padding:16px 14px 40px}header{padding:20px}.mascot{max-width:24%}.grid{grid-template-columns:1fr}}
+
+.card{overflow:hidden;padding:0 20px 20px;min-width:0}.art{width:calc(100% + 40px);height:112px;margin:0 -20px 14px;display:block}.stars{font-size:16px;letter-spacing:1px;color:#a5661b;margin:5px 0}.stars .off{color:#d4c8d4}.card details{width:100%;border-top:1px solid #eee1ea;padding-top:10px;margin:0 0 12px}.card summary{cursor:pointer;color:#68448b;font-weight:600}.card details p{font-size:15px;line-height:1.75}.card a{margin-top:auto}.card .note{font-size:13px}.grid{align-items:stretch}
 </style></head>
 <body><main><header><div><div class="eyebrow">DAILY LITTLE BRIEF</div><h1>科技信息跟踪</h1><p class="sub">每天一份科技与单机游戏简报</p><p class="sub">计划每天 09:00 更新</p></div>
 <svg class="mascot" viewBox="0 0 180 150" aria-label="微笑的小云朵" role="img"><path d="M35 95C10 87 17 56 39 53C35 26 68 17 85 37C105 13 140 30 141 53C169 54 175 91 151 102C128 114 55 112 35 95Z" fill="#fff" stroke="#8966a5" stroke-width="3"/><ellipse cx="63" cy="78" rx="4" ry="6" fill="#49355d"/><ellipse cx="113" cy="78" rx="4" ry="6" fill="#49355d"/><path d="M81 84q8 10 16 0" fill="none" stroke="#49355d" stroke-width="3" stroke-linecap="round"/><ellipse cx="51" cy="89" rx="8" ry="4" fill="#f5adc6"/><ellipse cx="125" cy="89" rx="8" ry="4" fill="#f5adc6"/><path d="M151 18l3 7 8 2-8 3-3 7-3-7-8-3 8-2Z" fill="#e9b95e"/></svg>
@@ -10,14 +12,43 @@
 <div class="toolbar"><label for="day">简报日期</label><select id="day"></select><input id="search" type="search" placeholder="搜索标题或摘要" aria-label="搜索"></div>
 <nav class="toolbar" id="filters" aria-label="分类"></nav>
 <h2 id="heading">每日简报</h2><p class="note" id="note"></p><div id="cards" class="grid"></div><p id="empty" class="empty" hidden>暂无符合条件的记录。</p>
-<footer>消息附原文链接。游戏上线时间及地区以官方公告为准。破解与社区栏目仅跟踪公开动态和风险。</footer>
+<footer>插图为原创示意图。星级按影响范围和实际进展评定。消息附原文链接。游戏上线时间及地区以官方公告为准。破解与社区栏目仅跟踪公开动态和风险。</footer>
 </main>
 <script>
 const categories=['全部','科技','PS5','Switch','PC','破解与社区'];let entries=[],filter='全部';
 const $=id=>document.getElementById(id);
 function filters(){for(const b of $('filters').children)b.classList.toggle('active',b.textContent===filter)}
 for(const cat of categories){let b=document.createElement('button');b.textContent=cat;b.onclick=()=>{filter=cat;filters();render()};$('filters').append(b)}filters();
-function render(){let e=entries.find(x=>x.date===$('day').value);$('heading').textContent=e?e.date+' 简报':'每日简报';$('note').textContent=e?.note||'';let q=$('search').value.toLowerCase();let list=(e?.items||[]).filter(x=>(filter==='全部'||x.category===filter)&&(x.title+' '+x.summary).toLowerCase().includes(q));$('cards').replaceChildren();$('empty').hidden=!!list.length;for(const x of list){let a=document.createElement('article');a.className='card';for(const [tag,cls,txt] of [['span','tag',x.category],['h3','',x.title],['small','note',x.date],['p','',x.summary]]){let el=document.createElement(tag);el.className=cls;el.textContent=txt;if(cls==='tag')el.dataset.cat=x.category;a.append(el)}let link=document.createElement('a');try{let u=new URL(x.url);if(['https:','http:'].includes(u.protocol)){link.href=u.href;link.target='_blank';link.rel='noopener noreferrer';link.textContent='查看原文 ↗';a.append(link)}}catch{}$('cards').append(a)}}
+
+const artShapes={
+ rocket:'<g transform="translate(125 8) rotate(28 45 45)"><path d="M45 3Q70 25 62 63H28Q20 25 45 3Z" fill="#fff" stroke="#765a95" stroke-width="3"/><circle cx="45" cy="32" r="10" fill="#b1d9ff" stroke="#765a95" stroke-width="3"/><path d="M28 48L15 68 29 61M62 48L75 68 61 61" fill="#ef9bb8" stroke="#765a95" stroke-width="3"/><path d="M36 66Q45 92 54 66Z" fill="#f5bb65"/></g>',
+ chip:'<g transform="translate(145 22)" stroke="#72578e" stroke-width="3"><rect x="0" y="0" width="66" height="66" rx="12" fill="#fff"/><rect x="13" y="13" width="40" height="40" rx="8" fill="#c8b4f0"/><path d="M12 -8v8m15 -8v8m15 -8v8m15 -8v8M12 66v8m15 -8v8m15 -8v8m15 -8v8M-8 12h8m-8 15h8m-8 15h8m-8 15h8M66 12h8m-8 15h8m-8 15h8m-8 15h8"/><path d="M24 34q9 12 18 0" fill="none"/></g>',
+ game:'<g transform="translate(119 25)" stroke="#72578e" stroke-width="3"><path d="M25 8Q42 3 52 15H76Q88 3 105 8Q120 14 125 50Q128 72 111 68L86 50H45L21 68Q4 74 5 50Q10 15 25 8Z" fill="#fff"/><path d="M30 22v22m-11 -11h22" stroke-width="6" stroke-linecap="round"/><circle cx="99" cy="26" r="5" fill="#f2a1bc"/><circle cx="111" cy="38" r="5" fill="#a9d9bf"/></g>',
+ camera:'<g transform="translate(135 25)" stroke="#72578e" stroke-width="3"><rect x="0" y="12" width="90" height="55" rx="12" fill="#fff"/><path d="M18 12l8 -10h25l9 10" fill="#d3bdf0"/><circle cx="48" cy="40" r="20" fill="#c0dfff"/><circle cx="48" cy="40" r="10" fill="#9678bd"/></g>',
+ atom:'<g transform="translate(180 55)" stroke="#72578e" stroke-width="3" fill="none"><ellipse rx="39" ry="14"/><ellipse rx="39" ry="14" transform="rotate(60)"/><ellipse rx="39" ry="14" transform="rotate(120)"/><circle r="7" fill="#f5a6bc"/></g>'
+};
+function artwork(x){
+ let theme=x.title.includes('星舰')?'rocket':x.title.includes('传感器')?'camera':x.title.includes('量子')?'atom':x.category==='科技'?'chip':'game';
+ let colors={科技:['#e8dfff','#d4edff'],PS5:['#dceaff','#e6e0ff'],Switch:['#ffe0e8','#fff0d7'],PC:['#d9f3e8','#dceaff'],'破解与社区':['#ffebcf','#f4e0ff']}[x.category]||['#eee1ff','#fff0d7'];
+ let id='grad'+Math.random().toString(36).slice(2);
+ let box=document.createElement('div');box.className='art';
+ box.innerHTML='<svg viewBox="0 0 340 112" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="'+id+'"><stop stop-color="'+colors[0]+'"/><stop offset="1" stop-color="'+colors[1]+'"/></linearGradient></defs><rect width="340" height="112" fill="url(#'+id+')"/><g fill="#fff" opacity=".8"><circle cx="42" cy="32" r="7"/><circle cx="284" cy="78" r="9"/><path d="M72 65l3 8 8 3-8 3-3 8-3-8-8-3 8-3Z"/><path d="M275 17l2 5 6 2-6 2-2 6-2-6-6-2 6-2Z"/></g>'+artShapes[theme]+'</svg>';
+ return box;
+}
+function render(){
+ let e=entries.find(x=>x.date===$('day').value);$('heading').textContent=e?e.date+' 简报':'每日简报';$('note').textContent=e?.note||'';
+ let q=$('search').value.toLowerCase();let list=(e?.items||[]).filter(x=>(filter==='全部'||x.category===filter)&&(x.title+' '+x.summary).toLowerCase().includes(q)).sort((a,b)=>(b.importance||0)-(a.importance||0));
+ $('cards').replaceChildren();$('empty').hidden=!!list.length;
+ for(const x of list){
+ let a=document.createElement('article');a.className='card';a.append(artwork(x));
+ for(const [tag,cls,txt] of [['span','tag',x.category],['h3','',x.title],['small','note',x.date],['p','',x.summary]]){
+ let el=document.createElement(tag);el.className=cls;el.textContent=txt;if(cls==='tag')el.dataset.cat=x.category;a.append(el)}
+ if(Number.isInteger(x.importance)&&x.importance>=1&&x.importance<=5){let st=document.createElement('div');st.className='stars';st.setAttribute('aria-label','重要度 '+x.importance+' 星，共 5 星');st.textContent='★'.repeat(x.importance)+'☆'.repeat(5-x.importance)+'  '+x.importance+'/5';a.append(st)}
+ if(x.detail){let d=document.createElement('details'),sum=document.createElement('summary'),p=document.createElement('p');sum.textContent='展开中文详情';p.textContent=x.detail;d.append(sum,p);a.append(d)}
+ let link=document.createElement('a');try{let u=new URL(x.url);if(['https:','http:'].includes(u.protocol)){link.href=u.href;link.target='_blank';link.rel='noopener noreferrer';link.textContent='查看原文 ↗';a.append(link)}}catch{}
+ $('cards').append(a)
+ }
+}
 $('day').onchange=render;$('search').oninput=render;
 fetch('./briefings.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(data=>{entries=data.sort((a,b)=>b.date.localeCompare(a.date));for(const e of entries){let o=document.createElement('option');o.value=e.date;o.textContent=e.date;$('day').append(o)}render()}).catch(()=>{$('note').textContent='简报加载失败，请通过网页服务访问或稍后重试。'});
 </script></body></html>

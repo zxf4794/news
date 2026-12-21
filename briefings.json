@@ -1,48 +1,96 @@
 [
   {
     "date": "2026-12-21",
-    "note": "包含过去 24 小时消息、近期研究和今日上线预告，具体日期见各条记录。",
+    "note": "今日精选 10 条。包含过去 24 小时动态、近期研究和仍有效的游戏预告，日期与状态见各条目。星级为影响度编辑判断。",
     "items": [
       {
         "category": "科技",
-        "title": "星舰发射倒计时因燃料泄漏暂停",
+        "importance": 4,
         "date": "12 月 20 日 · 最新进展",
-        "summary": "SpaceX 的第 16 次试飞倒计时因燃料泄漏暂停。完全复用仍是其研发目标，后续试飞关系到运力和成本验证。此次未完成发射。",
+        "title": "星舰试飞倒计时因燃料泄漏暂停",
+        "summary": "SpaceX 在第 16 次试飞前暂停倒计时，完全复用能力仍待验证。",
+        "detail": "美联社报道，发射准备期间出现燃料泄漏，团队暂停了倒计时。星舰的长期目标包括回收并重复使用飞船和助推器。对航天运输而言，复用若能稳定实现，有望降低发射成本；此次暂停也说明实际运行仍有工程难题。下一次发射时间需以官方公告为准。",
         "url": "https://apnews.com/article/f585cfb6b1850622b7a9dac5c770d985"
       },
       {
         "category": "科技",
-        "title": "Anthropic 的 AI 研究限制引发行业讨论",
-        "date": "12 月 20 日 · 行业动态",
-        "summary": "有关下一代 Claude 对大模型预训练研究设限的消息引发 Nvidia 等业内人士反应。可能影响使用 Claude 辅助模型研发的团队，具体限制以官方说明为准。",
-        "url": "https://www.axios.com/2026/12/20/anthropic-claude-research-nvidia-musk-ai"
+        "importance": 4,
+        "date": "12 月 20 日 · 行业回应",
+        "title": "Claude 限制部分 AI 预训练研究引发讨论",
+        "summary": "Anthropic 宣布下一代 Opus 将限制部分大模型预训练研究请求，业内对影响有不同看法。",
+        "detail": "公司说明，限制涉及训练数据、分词器、模型架构、优化器和规模扩展等研究。其应用中被拦截的请求可回退到较早模型，API 开发者可选择启用回退。该政策可能影响依赖 Claude 辅助研发的团队。公司称此举出于安全考虑，也承认可能误拦合法研究。",
+        "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+      },
+      {
+        "category": "科技",
+        "importance": 3,
+        "date": "12 月 18 日 · 近期研究",
+        "title": "NASA 验证飞机与地面之间的量子信号链路",
+        "summary": "研究团队完成首次飞行试验阶段，展示移动平台与地面传递单光子的可行性。",
+        "detail": "NASA 使用搭载设备的 PC-12 飞机和地面望远镜进行测试。研究团队需要持续跟踪飞机，维持光束视线。此次验证的是飞机到地面的量子信号传输，未来计划研究纠缠分发与交换。它距离大规模商用量子网络仍有距离。",
+        "url": "https://www.nasa.gov/aeronautics/quantum-communications-first/"
+      },
+      {
+        "category": "科技",
+        "importance": 3,
+        "date": "12 月 18 日 · 论文发表",
+        "title": "新型薄膜彩色传感器减少滤光损失",
+        "summary": "研究人员展示 32×32×3 的堆叠钙钛矿彩色传感器原型。",
+        "detail": "传统彩色成像常通过滤镜区分红绿蓝。论文中的器件把对不同波长敏感的薄膜层垂直堆叠，并集成到晶体管背板上。潜在用途包括低光成像和机器视觉。目前规模很小，耐久性、制造良率与量产成本仍需验证。",
+        "url": "https://www.nature.com/articles/s41566-026-02064-1"
       },
       {
         "category": "PS5",
-        "title": "Cast n Chill 登陆 PS5",
-        "date": "12 月 21 日 · 计划上线，12 月 15 日公布",
-        "summary": "这款休闲钓鱼游戏计划于今天登陆 PS5。可查看官方介绍了解玩法和版本信息。",
+        "importance": 3,
+        "date": "12 月 21 日上线 · 12 月 15 日公布",
+        "title": "Cast n Chill 计划登陆 PS5",
+        "summary": "休闲钓鱼游戏计划今天推出 PS5 版本。",
+        "detail": "官方介绍强调玩家可以主动钓鱼，也可以选择较轻松的游玩方式。喜欢慢节奏、收集和水景的玩家可以留意。实际商店上架时间与价格请查看所在地区的 PlayStation Store。",
         "url": "https://blog.playstation.com/2026/12/15/cast-n-chill-brings-laid-back-fishing-to-ps5-on-december-21/"
       },
       {
         "category": "PS5",
-        "title": "PS Plus 游戏目录更新安排",
-        "date": "12 月 22 日 · 计划加入，12 月 9 日公布",
-        "summary": "官方预告 LEGO Party!、Marvel Cosmic Invasion 和 Tales of the Shire 等于 12 月 22 日加入游戏目录。具体可用性以所在地区商店为准。",
+        "importance": 4,
+        "date": "12 月 22 日计划加入 · 12 月 9 日公布",
+        "title": "PS Plus 游戏目录将更新",
+        "summary": "官方预告 LEGO Party!、Marvel Cosmic Invasion 和 Tales of the Shire 等作品加入目录。",
+        "detail": "这是订阅游戏目录更新，适用会员档位与地区可能不同。乐高派对偏多人小游戏，Tales of the Shire 偏田园生活。订阅前请确认所在地区的具体阵容和有效会员资格。",
         "url": "https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/"
       },
       {
-        "category": "科技",
-        "title": "堆叠钙钛矿彩色传感器实现薄膜集成",
-        "date": "12 月 18 日 · 近期研究",
-        "summary": "论文报告了 32×32×3 的实验性彩色传感器，可无需传统吸收式彩色滤镜区分 RGB。对低光成像有研究价值，距离消费级产品仍有工程验证。",
-        "url": "https://www.nature.com/articles/s41566-026-02064-1"
+        "category": "Switch",
+        "importance": 3,
+        "date": "12 月 22 日计划上线 · 12 月 1 日公布",
+        "title": "Demon Turf 推出 Switch 2 版本",
+        "summary": "平台跳跃游戏将推出 Switch 2 版，原版持有者有升级折扣。",
+        "detail": "发行方介绍了性能与画质模式以及鼠标控制。性能模式目标为 1080p、60 帧。报道提到原 Switch 版本持有者可享七五折扣幅度，即优惠 75%，具体价格以地区商店为准。",
+        "url": "https://www.gematsu.com/2026/12/demon-turf-coming-to-switch-2-on-december-22"
+      },
+      {
+        "category": "PC",
+        "importance": 3,
+        "date": "12 月 17 日开始 · 活动进行中",
+        "title": "Steam 冬季特卖持续至 1 月 4 日",
+        "summary": "Valve 公布冬季特卖和年度奖项投票安排。",
+        "detail": "官方给出的特卖时间为美国太平洋时间 12 月 17 日上午 10 点至 1 月 4 日上午 10 点。年度奖项投票计划于 1 月 2 日结束。不同地区价格和参与游戏可能不同，购买前可比较历史价格。",
+        "url": "https://store.steampowered.com/news/collection/steam?emclan=103582791457287600&emgid=678515036155545443"
+      },
+      {
+        "category": "PC",
+        "importance": 3,
+        "date": "12 月 19 日报道 · 发售前信息",
+        "title": "女神异闻录 4 Revival 公布 PC 配置",
+        "summary": "媒体根据 Steam 页面整理了最低和推荐配置。",
+        "detail": "报道中的推荐配置为 i7-12700K 或 Ryzen 7 7700X、16 GB 内存、RTX 3070 Ti 或 RX 6750 XT，预留 65 GB 空间。推荐目标为 1080p 质量设置下 60 帧。配置可能随开发调整，请以商店最新页面为准。",
+        "url": "https://www.pcgamer.com/games/rpg/persona-4-revivals-new-graphics-come-with-some-beefy-recommended-hardware/"
       },
       {
         "category": "破解与社区",
-        "title": "PS5 固件更新与越狱声明",
+        "importance": 2,
         "date": "12 月 15 日报道 · 背景追踪",
-        "summary": "媒体报道索尼发布系统更新，此前社区曾声称攻破旧版固件。声明的可用性与适用版本仍需独立验证，更新可能影响兼容性。",
+        "title": "PS5 固件更新后社区继续讨论越狱声明",
+        "summary": "媒体报道系统更新及社区对旧固件的越狱声明，实际适用范围仍待核实。",
+        "detail": "报道涉及索尼固件安全更新和开发者此前的公开说法。固件版本会影响兼容性，社区声明不等于存在稳定公开工具。留意冒充下载器和账号盗用风险。本条为背景资料，未核实到过去 24 小时有重大新突破。",
         "url": "https://www.gamesradar.com/hardware/new-ps5-update-drops-days-after-hackers-apparently-jailbroke-the-previous-firmware-amid-dwindling-motivation-to-keep-up-with-sonys-patches/"
       }
     ]
