@@ -1,0 +1,50 @@
+[
+  {
+    "date": "2026-12-21",
+    "note": "包含过去 24 小时消息、近期研究和今日上线预告，具体日期见各条记录。",
+    "items": [
+      {
+        "category": "科技",
+        "title": "星舰发射倒计时因燃料泄漏暂停",
+        "date": "12 月 20 日 · 最新进展",
+        "summary": "SpaceX 的第 16 次试飞倒计时因燃料泄漏暂停。完全复用仍是其研发目标，后续试飞关系到运力和成本验证。此次未完成发射。",
+        "url": "https://apnews.com/article/f585cfb6b1850622b7a9dac5c770d985"
+      },
+      {
+        "category": "科技",
+        "title": "Anthropic 的 AI 研究限制引发行业讨论",
+        "date": "12 月 20 日 · 行业动态",
+        "summary": "有关下一代 Claude 对大模型预训练研究设限的消息引发 Nvidia 等业内人士反应。可能影响使用 Claude 辅助模型研发的团队，具体限制以官方说明为准。",
+        "url": "https://www.axios.com/2026/12/20/anthropic-claude-research-nvidia-musk-ai"
+      },
+      {
+        "category": "PS5",
+        "title": "Cast n Chill 登陆 PS5",
+        "date": "12 月 21 日 · 计划上线，12 月 15 日公布",
+        "summary": "这款休闲钓鱼游戏计划于今天登陆 PS5。可查看官方介绍了解玩法和版本信息。",
+        "url": "https://blog.playstation.com/2026/12/15/cast-n-chill-brings-laid-back-fishing-to-ps5-on-december-21/"
+      },
+      {
+        "category": "PS5",
+        "title": "PS Plus 游戏目录更新安排",
+        "date": "12 月 22 日 · 计划加入，12 月 9 日公布",
+        "summary": "官方预告 LEGO Party!、Marvel Cosmic Invasion 和 Tales of the Shire 等于 12 月 22 日加入游戏目录。具体可用性以所在地区商店为准。",
+        "url": "https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/"
+      },
+      {
+        "category": "科技",
+        "title": "堆叠钙钛矿彩色传感器实现薄膜集成",
+        "date": "12 月 18 日 · 近期研究",
+        "summary": "论文报告了 32×32×3 的实验性彩色传感器，可无需传统吸收式彩色滤镜区分 RGB。对低光成像有研究价值，距离消费级产品仍有工程验证。",
+        "url": "https://www.nature.com/articles/s41566-026-02064-1"
+      },
+      {
+        "category": "破解与社区",
+        "title": "PS5 固件更新与越狱声明",
+        "date": "12 月 15 日报道 · 背景追踪",
+        "summary": "媒体报道索尼发布系统更新，此前社区曾声称攻破旧版固件。声明的可用性与适用版本仍需独立验证，更新可能影响兼容性。",
+        "url": "https://www.gamesradar.com/hardware/new-ps5-update-drops-days-after-hackers-apparently-jailbroke-the-previous-firmware-amid-dwindling-motivation-to-keep-up-with-sonys-patches/"
+      }
+    ]
+  }
+]
