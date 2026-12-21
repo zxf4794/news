@@ -10,7 +10,9 @@
         "title": "星舰试飞倒计时因燃料泄漏暂停",
         "summary": "SpaceX 在第 16 次试飞前暂停倒计时，完全复用能力仍待验证。",
         "detail": "美联社报道，发射准备期间出现燃料泄漏，团队暂停了倒计时。星舰的长期目标包括回收并重复使用飞船和助推器。对航天运输而言，复用若能稳定实现，有望降低发射成本；此次暂停也说明实际运行仍有工程难题。下一次发射时间需以官方公告为准。",
-        "url": "https://apnews.com/article/f585cfb6b1850622b7a9dac5c770d985"
+        "url": "https://apnews.com/article/f585cfb6b1850622b7a9dac5c770d985",
+        "sourceText": "美联社报道，星舰第 16 次试飞的发射准备因燃料泄漏暂停。SpaceX 希望最终实现飞船与助推器的重复使用。",
+        "analysis": "复用若能稳定实现，可能降低多次发射的边际成本，因此值得关注。此次暂停也说明地面准备与可靠性仍是关键环节。四星反映其对航天运输的潜在影响，实际成本收益还需后续试飞验证。"
       },
       {
         "category": "科技",
@@ -19,7 +21,9 @@
         "title": "Claude 限制部分 AI 预训练研究引发讨论",
         "summary": "Anthropic 宣布下一代 Opus 将限制部分大模型预训练研究请求，业内对影响有不同看法。",
         "detail": "公司说明，限制涉及训练数据、分词器、模型架构、优化器和规模扩展等研究。其应用中被拦截的请求可回退到较早模型，API 开发者可选择启用回退。该政策可能影响依赖 Claude 辅助研发的团队。公司称此举出于安全考虑，也承认可能误拦合法研究。",
-        "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+        "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+        "sourceText": "Anthropic 表示，下一代 Opus 将限制涉及大语言模型预训练的部分研究请求。范围包括训练数据、分词器、模型架构、优化器和规模扩展。应用中可回退到较早模型，API 开发者可选择启用回退。",
+        "analysis": "这会影响把 Claude 用于模型研发的团队，可能需要调整工作流程。限制范围也可能出现误判。四星主要考虑其对 AI 研发工具使用方式的影响，具体执行效果仍需观察。"
       },
       {
         "category": "科技",
@@ -28,7 +32,9 @@
         "title": "NASA 验证飞机与地面之间的量子信号链路",
         "summary": "研究团队完成首次飞行试验阶段，展示移动平台与地面传递单光子的可行性。",
         "detail": "NASA 使用搭载设备的 PC-12 飞机和地面望远镜进行测试。研究团队需要持续跟踪飞机，维持光束视线。此次验证的是飞机到地面的量子信号传输，未来计划研究纠缠分发与交换。它距离大规模商用量子网络仍有距离。",
-        "url": "https://www.nasa.gov/aeronautics/quantum-communications-first/"
+        "url": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
+        "sourceText": "NASA 介绍了飞机与地面站之间的单光子信号试验。研究团队使用飞机上的设备与地面望远镜建立链路，并持续跟踪飞行中的飞机。后续计划研究纠缠分发和交换。",
+        "analysis": "移动平台能够参与量子通信，是扩展网络覆盖的一项工程验证。现阶段只完成早期链路试验，距离稳定商用还有距离，因此评为三星。"
       },
       {
         "category": "科技",
@@ -37,7 +43,9 @@
         "title": "新型薄膜彩色传感器减少滤光损失",
         "summary": "研究人员展示 32×32×3 的堆叠钙钛矿彩色传感器原型。",
         "detail": "传统彩色成像常通过滤镜区分红绿蓝。论文中的器件把对不同波长敏感的薄膜层垂直堆叠，并集成到晶体管背板上。潜在用途包括低光成像和机器视觉。目前规模很小，耐久性、制造良率与量产成本仍需验证。",
-        "url": "https://www.nature.com/articles/s41566-026-02064-1"
+        "url": "https://www.nature.com/articles/s41566-026-02064-1",
+        "sourceText": "论文报告了一个 32×32×3 的堆叠钙钛矿彩色成像器件。不同薄膜层对不同光谱敏感，研究人员将其集成到薄膜晶体管背板上。",
+        "analysis": "这种结构有机会减少传统彩色滤镜带来的光损失，对低光成像和机器视觉有研究价值。原型规模仍小，量产良率和耐久性尚待验证，影响暂以三星评估。"
       },
       {
         "category": "PS5",
@@ -46,7 +54,9 @@
         "title": "Cast n Chill 计划登陆 PS5",
         "summary": "休闲钓鱼游戏计划今天推出 PS5 版本。",
         "detail": "官方介绍强调玩家可以主动钓鱼，也可以选择较轻松的游玩方式。喜欢慢节奏、收集和水景的玩家可以留意。实际商店上架时间与价格请查看所在地区的 PlayStation Store。",
-        "url": "https://blog.playstation.com/2026/12/15/cast-n-chill-brings-laid-back-fishing-to-ps5-on-december-21/"
+        "url": "https://blog.playstation.com/2026/12/15/cast-n-chill-brings-laid-back-fishing-to-ps5-on-december-21/",
+        "sourceText": "PlayStation 官方博客宣布 Cast n Chill 计划于 12 月 21 日登陆 PS5。游戏提供主动钓鱼和较轻松的游玩方式。",
+        "analysis": "适合喜欢慢节奏休闲游戏的玩家。此次主要是平台扩展，对已有玩家的影响取决于是否需要主机版本。上架时间与价格以所在地区商店为准。"
       },
       {
         "category": "PS5",
@@ -55,7 +65,9 @@
         "title": "PS Plus 游戏目录将更新",
         "summary": "官方预告 LEGO Party!、Marvel Cosmic Invasion 和 Tales of the Shire 等作品加入目录。",
         "detail": "这是订阅游戏目录更新，适用会员档位与地区可能不同。乐高派对偏多人小游戏，Tales of the Shire 偏田园生活。订阅前请确认所在地区的具体阵容和有效会员资格。",
-        "url": "https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/"
+        "url": "https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/",
+        "sourceText": "PlayStation 官方公布 12 月游戏目录安排，包含 LEGO Party!、Marvel Cosmic Invasion 和 Tales of the Shire 等作品，计划于 12 月 22 日加入。",
+        "analysis": "订阅用户可关注其中适合自己的作品，尤其是偏单人田园体验的 Tales of the Shire。目录与会员档位可能因地区而异。四星体现其对订阅用户选购决策的参考价值。"
       },
       {
         "category": "Switch",
@@ -64,7 +76,9 @@
         "title": "Demon Turf 推出 Switch 2 版本",
         "summary": "平台跳跃游戏将推出 Switch 2 版，原版持有者有升级折扣。",
         "detail": "发行方介绍了性能与画质模式以及鼠标控制。性能模式目标为 1080p、60 帧。报道提到原 Switch 版本持有者可享 75% 的价格优惠，具体价格以地区商店为准。",
-        "url": "https://www.gematsu.com/2026/12/demon-turf-coming-to-switch-2-on-december-22"
+        "url": "https://www.gematsu.com/2026/12/demon-turf-coming-to-switch-2-on-december-22",
+        "sourceText": "Gematsu 报道，Demon Turf 的 Switch 2 版计划于 12 月 22 日推出。原 Switch 版持有者可享 75% 的升级价格优惠。发行方介绍了性能与画质模式以及鼠标控制。",
+        "analysis": "对已有游戏的玩家，升级价格和操作方式是主要考虑因素。性能模式目标为 1080p、60 帧。实际表现与地区价格仍需上架后确认。"
       },
       {
         "category": "PC",
@@ -73,7 +87,9 @@
         "title": "Steam 冬季特卖持续至 1 月 4 日",
         "summary": "Valve 公布冬季特卖和年度奖项投票安排。",
         "detail": "官方给出的特卖时间为美国太平洋时间 12 月 17 日上午 10 点至 1 月 4 日上午 10 点。年度奖项投票计划于 1 月 2 日结束。不同地区价格和参与游戏可能不同，购买前可比较历史价格。",
-        "url": "https://store.steampowered.com/news/collection/steam?emclan=103582791457287600&emgid=678515036155545443"
+        "url": "https://store.steampowered.com/news/collection/steam?emclan=103582791457287600&emgid=678515036155545443",
+        "sourceText": "Valve 公布 Steam 冬季特卖从美国太平洋时间 12 月 17 日上午 10 点持续至 1 月 4 日上午 10 点。年度奖项投票计划于 1 月 2 日结束。",
+        "analysis": "活动覆盖许多 PC 游戏，适合有明确愿望清单的玩家集中比较价格。折扣幅度不等于历史最低价，购买前可核对所在地区的价格。"
       },
       {
         "category": "PC",
@@ -82,7 +98,9 @@
         "title": "女神异闻录 4 Revival 公布 PC 配置",
         "summary": "媒体根据 Steam 页面整理了最低和推荐配置。",
         "detail": "报道中的推荐配置为 i7-12700K 或 Ryzen 7 7700X、16 GB 内存、RTX 3070 Ti 或 RX 6750 XT，预留 65 GB 空间。推荐目标为 1080p 质量设置下 60 帧。配置可能随开发调整，请以商店最新页面为准。",
-        "url": "https://www.pcgamer.com/games/rpg/persona-4-revivals-new-graphics-come-with-some-beefy-recommended-hardware/"
+        "url": "https://www.pcgamer.com/games/rpg/persona-4-revivals-new-graphics-come-with-some-beefy-recommended-hardware/",
+        "sourceText": "PC Gamer 根据 Steam 页面报道，女神异闻录 4 Revival 推荐使用 i7-12700K 或 Ryzen 7 7700X、16 GB 内存、RTX 3070 Ti 或 RX 6750 XT，并预留 65 GB 空间。",
+        "analysis": "报道中的推荐目标是 1080p 质量设置下 60 帧。可据此初步判断电脑是否满足需求，实际帧率仍需发售后的测试。配置也可能在开发期间调整。"
       },
       {
         "category": "破解与社区",
@@ -91,7 +109,9 @@
         "title": "PS5 固件更新后社区继续讨论越狱声明",
         "summary": "媒体报道系统更新及社区对旧固件的越狱声明，实际适用范围仍待核实。",
         "detail": "报道涉及索尼固件安全更新和开发者此前的公开说法。固件版本会影响兼容性，社区声明不等于存在稳定公开工具。留意冒充下载器和账号盗用风险。本条为背景资料，未核实到过去 24 小时有重大新突破。",
-        "url": "https://www.gamesradar.com/hardware/new-ps5-update-drops-days-after-hackers-apparently-jailbroke-the-previous-firmware-amid-dwindling-motivation-to-keep-up-with-sonys-patches/"
+        "url": "https://www.gamesradar.com/hardware/new-ps5-update-drops-days-after-hackers-apparently-jailbroke-the-previous-firmware-amid-dwindling-motivation-to-keep-up-with-sonys-patches/",
+        "sourceText": "GamesRadar 报道了 PS5 系统更新，以及社区开发者此前对旧版固件越狱的声明。报道提到更新包含安全修复。",
+        "analysis": "固件版本会影响相关工具的适用范围。社区声明的稳定性和公开可用性仍需独立验证。此条为背景追踪，影响有限，留意冒充下载工具的风险。"
       }
     ]
   }
