@@ -11,6 +11,40 @@ dialog{padding:0;border:1px solid #e5d7eb;border-radius:24px;background:#fffdfb;
 dialog::backdrop{background:#30253e70;backdrop-filter:blur(3px)}.dialog-scroll{padding:26px 30px;max-height:min(78vh,760px);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#cbb4db transparent}
 .dialog-scroll h2{margin:5px 0 10px;line-height:1.4}.dialog-scroll h3{font-size:16px;margin:0 0 6px}.dialog-scroll p{line-height:1.85;margin:0}.source-block,.analysis-block{margin-top:18px;padding:16px 18px;border-radius:14px}.source-block{background:#f2eaff;border-left:4px solid #9674ba}.analysis-block{background:#fff1dc;border-left:4px solid #d5a354}.dialog-scroll a{display:inline-block;margin-top:16px;font-size:14px}
 @media(max-width:520px){.dialog-scroll{padding:20px}}
+
+main{max-width:1000px;padding:16px 20px 32px}
+header{padding:12px 20px;border-radius:18px;border-width:1px}
+header h1{font-size:clamp(24px,3vw,32px);margin:1px 0}
+header .sub{font-size:13px;margin:0;display:inline}
+header .sub+.sub{margin-left:12px}
+.mascot{width:72px;height:60px}
+.eyebrow{font-size:10px;letter-spacing:1px}
+.toolbar{margin:10px 0;gap:7px}
+.toolbar button,.toolbar select,.toolbar input{padding:5px 12px;font-size:14px}
+h2{font-size:20px;margin:12px 0 2px}
+#note{font-size:12px;margin:2px 0 8px}
+.grid{display:block;margin:8px 0 0;background:#fff;border:1px solid #e7dce8;border-radius:14px;overflow:hidden}
+.card{display:grid;grid-template-columns:100px minmax(0,1fr) 104px;align-items:center;gap:12px;padding:9px 14px;background:transparent;border:0;border-bottom:1px solid #eee5ed;border-radius:0;box-shadow:none;min-height:46px}
+.card:last-child{border-bottom:0}
+.card:hover{background:#fbf5ff}
+.card .tag{justify-self:start;align-self:center;font-size:12px;padding:2px 9px;white-space:nowrap}
+.card h3{font-size:16px;line-height:1.4;margin:0;min-width:0}
+.card .title-open{font-weight:600;width:100%;line-height:1.4}
+.card-bottom{margin:0;padding:0;justify-self:end}
+.card .stars{font-size:14px;letter-spacing:0;white-space:nowrap;margin:0}
+.row-date{display:none}
+footer{margin-top:16px;padding-top:10px}
+@media(max-width:600px){
+ main{padding:10px 10px 24px}
+ header{padding:9px 12px}
+ .mascot{width:48px;height:42px}
+ header .sub{display:block}
+ header .sub+.sub{margin-left:0}
+ .card{grid-template-columns:1fr auto;gap:3px 8px;padding:8px 10px}
+ .card .tag{grid-column:1;grid-row:1}
+ .card h3{grid-column:1;grid-row:2;font-size:15px}
+ .card-bottom{grid-column:2;grid-row:1 / span 2}
+}
 </style></head>
 <body><main><header><div><div class="eyebrow">DAILY LITTLE BRIEF</div><h1>科技信息跟踪</h1><p class="sub">每天一份科技与单机游戏简报</p><p class="sub">计划每天 08:15 更新</p></div>
 <svg class="mascot" viewBox="0 0 180 150" aria-label="微笑的小云朵" role="img"><path d="M35 95C10 87 17 56 39 53C35 26 68 17 85 37C105 13 140 30 141 53C169 54 175 91 151 102C128 114 55 112 35 95Z" fill="#fff" stroke="#8966a5" stroke-width="3"/><ellipse cx="63" cy="78" rx="4" ry="6" fill="#49355d"/><ellipse cx="113" cy="78" rx="4" ry="6" fill="#49355d"/><path d="M81 84q8 10 16 0" fill="none" stroke="#49355d" stroke-width="3" stroke-linecap="round"/><ellipse cx="51" cy="89" rx="8" ry="4" fill="#f5adc6"/><ellipse cx="125" cy="89" rx="8" ry="4" fill="#f5adc6"/><path d="M151 18l3 7 8 2-8 3-3 7-3-7-8-3 8-2Z" fill="#e9b95e"/></svg>
@@ -62,18 +96,27 @@ $('article-dialog').addEventListener('click',e=>{
  let r=e.currentTarget.getBoundingClientRect();
  if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)e.currentTarget.close();
 });
+
 function render(){
- let e=entries.find(x=>x.date===$('day').value);$('heading').textContent=e?e.date+' 简报':'每日简报';$('note').textContent=e?.note||'';
- let q=$('search').value.toLowerCase();let list=(e?.items||[]).filter(x=>(filter==='全部'||x.category===filter)&&(x.title+' '+(x.summary||'')+' '+(x.sourceText||'')+' '+(x.analysis||'')).toLowerCase().includes(q)).sort((a,b)=>(b.importance||0)-(a.importance||0));
+ let e=entries.find(x=>x.date===$('day').value);
+ $('heading').textContent=e?e.date+' 简报':'每日简报';
+ $('note').textContent=e?.note||'';
+ let q=$('search').value.toLowerCase();
+ let list=(e?.items||[]).filter(x=>(filter==='全部'||x.category===filter)&&(x.title+' '+(x.summary||'')+' '+(x.sourceText||'')+' '+(x.analysis||'')).toLowerCase().includes(q)).sort((a,b)=>(b.importance||0)-(a.importance||0));
  $('cards').replaceChildren();$('empty').hidden=!!list.length;
  for(const x of list){
- let a=document.createElement('article');a.className='card';a.append(artwork(x));
- let tag=document.createElement('span');tag.className='tag';tag.dataset.cat=x.category;tag.textContent=x.category;a.append(tag);
- let h=document.createElement('h3'),button=document.createElement('button');button.className='title-open';button.textContent=x.title;button.setAttribute('aria-haspopup','dialog');button.onclick=()=>openArticle(x);h.append(button);a.append(h);
- let date=document.createElement('small');date.className='note';date.textContent=x.date;a.append(date);
- let bottom=document.createElement('div');bottom.className='card-bottom';
- if(Number.isInteger(x.importance)&&x.importance>=1&&x.importance<=5){let st=document.createElement('div');st.className='stars';st.setAttribute('aria-label','重要度 '+x.importance+' 星，共 5 星');st.textContent='★'.repeat(x.importance)+'☆'.repeat(5-x.importance)+'  '+x.importance+'/5';bottom.append(st)}
- let link=safeLink(x.url,'查看原文 ↗');if(link)bottom.append(link);a.append(bottom);$('cards').append(a)
+  let a=document.createElement('article');a.className='card';
+  let tag=document.createElement('span');tag.className='tag';tag.dataset.cat=x.category;tag.textContent=x.category;a.append(tag);
+  let h=document.createElement('h3'),button=document.createElement('button');
+  button.className='title-open';button.textContent=x.title;button.title=x.date;
+  button.setAttribute('aria-haspopup','dialog');button.onclick=()=>openArticle(x);h.append(button);a.append(h);
+  let bottom=document.createElement('div');bottom.className='card-bottom';
+  if(Number.isInteger(x.importance)&&x.importance>=1&&x.importance<=5){
+   let st=document.createElement('div');st.className='stars';
+   st.setAttribute('aria-label','重要度 '+x.importance+' 星，共 5 星');
+   st.textContent='★'.repeat(x.importance)+'☆'.repeat(5-x.importance);bottom.append(st);
+  }
+  a.append(bottom);$('cards').append(a);
  }
 }
 $('day').onchange=render;$('search').oninput=render;
