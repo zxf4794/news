@@ -1,5 +1,111 @@
 [
   {
+    "date": "2026-12-22",
+    "note": "今日精选 10 条。含 12 月 21 日消息、今日计划和仍有效的活动与背景，具体日期见各条记录。星级为编辑对影响范围的判断。",
+    "items": [
+      {
+        "category": "科技",
+        "importance": 5,
+        "date": "12 月 21 日 · 官方发布",
+        "title": "OpenAI 推出面向科研与企业的 Voyager 计划",
+        "summary": "OpenAI 宣布通过 Voyager 与一小批企业和研究机构合作，首个提供的模型是 GPT-Ada。官方展示了芯片设计、软件优化、机器人及游戏场景制作等案例。部分结果来自内部实验和合作伙伴。",
+        "sourceText": "OpenAI 宣布通过 Voyager 与一小批企业和研究机构合作，首个提供的模型是 GPT-Ada。官方展示了芯片设计、软件优化、机器人及游戏场景制作等案例。部分结果来自内部实验和合作伙伴。",
+        "analysis": "这项计划可能改变大型工程团队试验设计方案的方式。官方案例显示模型能参与从生成到验证的多个环节，应用范围较广，因此评为五星。模型目前通过合作计划提供，实际收益仍取决于独立验证和工程成本。",
+        "url": "https://openai.com/index/voyager/"
+      },
+      {
+        "category": "科技",
+        "importance": 4,
+        "date": "12 月 21 日 · 发射成功",
+        "title": "长征八号甲发射卫星互联网低轨32组卫星",
+        "summary": "国家航天局网站发布消息，12 月 21 日 8 时 46 分，长征八号甲在海南商业航天发射场发射卫星互联网低轨32组卫星。卫星进入预定轨道，火箭可满足中低轨星座组网需求。",
+        "sourceText": "国家航天局网站发布消息，12 月 21 日 8 时 46 分，长征八号甲在海南商业航天发射场发射卫星互联网低轨32组卫星。卫星进入预定轨道，火箭可满足中低轨星座组网需求。",
+        "analysis": "持续组网是扩大卫星通信覆盖的基础，对偏远地区和移动通信有潜在价值。此次发射提供了新的部署进展，用户何时获得服务还取决于星座建设、地面设施和运营安排。",
+        "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10829720/content.html"
+      },
+      {
+        "category": "科技",
+        "importance": 4,
+        "date": "12 月 21 日 · 产品公告",
+        "title": "OpenAI 扩展安全研究模型的受限访问",
+        "summary": "OpenAI 宣布向部分 Daybreak 客户提供 GPT-6.2 Cyber，并扩大其他模型在安全研究中的测试范围。公司称模型可帮助分析软件和固件、提出修复，并设置账户及使用限制。",
+        "sourceText": "OpenAI 宣布向部分 Daybreak 客户提供 GPT-6.2 Cyber，并扩大其他模型在安全研究中的测试范围。公司称模型可帮助分析软件和固件、提出修复，并设置账户及使用限制。",
+        "analysis": "对软件维护者而言，更快识别问题和验证修复可能缩短暴露时间。公布的性能主要来自公司评测，使用权限也有限。四星体现防御工具可能产生的广泛影响。",
+        "url": "https://openai.com/index/introducing-gpt-6-2-cyber/"
+      },
+      {
+        "category": "科技",
+        "importance": 3,
+        "date": "12 月 21 日 · 预印本介绍",
+        "title": "GPT-Ada 参与两项理论物理研究",
+        "summary": "OpenAI 介绍两篇预印本，一篇研究 M 理论中宇宙加速膨胀的模型，另一篇讨论在空间网格上模拟粒子标准模型的时间演化。研究者使用模型协助推导和检查。",
+        "sourceText": "OpenAI 介绍两篇预印本，一篇研究 M 理论中宇宙加速膨胀的模型，另一篇讨论在空间网格上模拟粒子标准模型的时间演化。研究者使用模型协助推导和检查。",
+        "analysis": "这类工具有助于研究人员探索复杂计算，但成果属于理论研究，预印本还需同行检验。对生产生活的直接影响目前有限，三星主要反映其科研方法价值。",
+        "url": "https://openai.com/index/gpt-ada-physics/"
+      },
+      {
+        "category": "PS5",
+        "importance": 4,
+        "date": "12 月 22 日计划加入 · 12 月 9 日公布",
+        "title": "PS Plus 今日目录更新包含多款单机作品",
+        "summary": "PlayStation 博客列出 LEGO Party!、Marvel Cosmic Invasion 和 Tales of the Shire 等计划于 12 月 22 日加入的作品，并说明部分地区的上架日期。Tales of the Shire 提供种植、钓鱼和家园装饰等活动。",
+        "sourceText": "PlayStation 博客列出 LEGO Party!、Marvel Cosmic Invasion 和 Tales of the Shire 等计划于 12 月 22 日加入的作品，并说明部分地区的上架日期。Tales of the Shire 提供种植、钓鱼和家园装饰等活动。",
+        "analysis": "已有订阅的玩家可先查看目录再决定是否单独购买。不同地区和会员档位的阵容可能变化，建议以本地商店为准。四星反映这次更新对订阅选择的实用价值。",
+        "url": "https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/"
+      },
+      {
+        "category": "Switch",
+        "importance": 3,
+        "date": "12 月 21 日开始 · 活动进行中",
+        "title": "Nintendo eShop 节日折扣开启",
+        "summary": "Nintendo 加拿大官网宣布 Play the Hits 数字游戏促销，涵盖 Switch 和 Switch 2 的部分作品，活动至美国太平洋时间 1 月 3 日晚结束。其他地区活动安排可能不同。",
+        "sourceText": "Nintendo 加拿大官网宣布 Play the Hits 数字游戏促销，涵盖 Switch 和 Switch 2 的部分作品，活动至美国太平洋时间 1 月 3 日晚结束。其他地区活动安排可能不同。",
+        "analysis": "有购买计划的玩家可以查看本区商店的实际价格和版本。折扣对购物决策有帮助，三星反映活动主要影响短期购买选择。",
+        "url": "https://www.nintendo.com/en-ca/whatsnew/play-the-hits-save-on-a-variety-of-must-play-digital-games/"
+      },
+      {
+        "category": "Switch",
+        "importance": 3,
+        "date": "12 月 22 日计划上线 · 12 月 1 日公布",
+        "title": "Demon Turf 的 Switch 2 版计划今日推出",
+        "summary": "Gematsu 报道，平台跳跃游戏 Demon Turf 将推出 Switch 2 版。发行方介绍了性能和画质模式及鼠标控制，原 Switch 版持有者可享 75% 的升级价格优惠。",
+        "sourceText": "Gematsu 报道，平台跳跃游戏 Demon Turf 将推出 Switch 2 版。发行方介绍了性能和画质模式及鼠标控制，原 Switch 版持有者可享 75% 的升级价格优惠。",
+        "analysis": "性能模式以 1080p、60 帧为目标，适合关注操作流畅度的玩家留意。实际表现和升级价格仍需以发售后的测试与所在地区商店为准。",
+        "url": "https://www.gematsu.com/2026/12/demon-turf-coming-to-switch-2-on-december-22"
+      },
+      {
+        "category": "PS5",
+        "importance": 2,
+        "date": "12 月 17 日公布 · 试玩背景",
+        "title": "皇牌空战8试玩版支持继承战役进度",
+        "summary": "Gematsu 引述万代南梦宫公告，Ace Combat 8: Wings of Theve 的试玩版已登陆 PS5、Xbox 和 Steam。可体验至第 4 个任务及部分训练，战役进度可转入正式版，试玩版不含在线模式。",
+        "sourceText": "Gematsu 引述万代南梦宫公告，Ace Combat 8: Wings of Theve 的试玩版已登陆 PS5、Xbox 和 Steam。可体验至第 4 个任务及部分训练，战役进度可转入正式版，试玩版不含在线模式。",
+        "analysis": "想先体验操控和战役节奏的玩家可以试用。消息已发布数日，作为仍有用的试玩信息收录，影响主要限于对该游戏感兴趣的玩家。",
+        "url": "https://www.gematsu.com/2026/12/ace-combat-8-wings-of-theve-demo-now-available"
+      },
+      {
+        "category": "PC",
+        "importance": 2,
+        "date": "12 月 17 日开始 · 活动进行中",
+        "title": "Steam 冬季特卖持续至 1 月 4 日",
+        "summary": "Valve 公布冬季特卖从美国太平洋时间 12 月 17 日上午 10 点持续至 1 月 4 日上午 10 点。年度奖项投票计划于 1 月 2 日结束。",
+        "sourceText": "Valve 公布冬季特卖从美国太平洋时间 12 月 17 日上午 10 点持续至 1 月 4 日上午 10 点。年度奖项投票计划于 1 月 2 日结束。",
+        "analysis": "活动仍在进行，可结合愿望清单查看本区价格。折扣幅度不代表历史最低价。本条是有效活动提醒，消息本身并非今日发布。",
+        "url": "https://store.steampowered.com/news/collection/steam?emclan=103582791457287600&emgid=678515036155545443"
+      },
+      {
+        "category": "破解与社区",
+        "importance": 3,
+        "date": "12 月 21 日报道 · 授权情况待核实",
+        "title": "Steam 上的两款 PS1 旧作引发来源争议",
+        "summary": "PC Gamer 报道，Alundra 和 Team Buddies 出现 Steam 页面，页面所列开发者信息与原作团队不同。报道记录了社区对移植质量及素材来源的疑问，并指出尚未见正式公告。",
+        "sourceText": "PC Gamer 报道，Alundra 和 Team Buddies 出现 Steam 页面，页面所列开发者信息与原作团队不同。报道记录了社区对移植质量及素材来源的疑问，并指出尚未见正式公告。",
+        "analysis": "旧作重新上架涉及授权、署名与保存游戏历史等问题。现有信息不足以确认授权状态，购买前可查看发行商说明及后续公告。三星体现其对经典游戏发行可信度的参考价值。",
+        "url": "https://www.pcgamer.com/software/ai/ps1-classics-show-up-on-steam-without-mention-of-their-original-creators-players-accuse-them-of-being-low-effort-vibe-coded-ports/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-21",
     "note": "今日精选 10 条。包含过去 24 小时动态、近期研究和仍有效的游戏预告，日期与状态见各条目。星级为影响度编辑判断。",
     "items": [
