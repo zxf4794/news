@@ -1,5 +1,111 @@
 [
   {
+    "date": "2026-12-23",
+    "note": "精选 10 条。优先整理 12 月 22 日消息，另补充 19 日社区动态和 21 日模型发布，日期与状态见各条记录。星级为编辑判断。",
+    "items": [
+      {
+        "category": "科技",
+        "importance": 5,
+        "date": "2026-12-22 · 试飞完成",
+        "title": "星舰首次在同一次试飞中回收飞船和助推器",
+        "summary": "SpaceX 在第 16 次试飞中先后用发射塔机械臂接住超级重型助推器和星舰飞船。飞船在轨运行约 22 小时，并部署了 24 颗星链卫星。",
+        "sourceText": "美联社报道，助推器于周一返回发射场，飞船于周二返回并被塔架接住。这是两级在同一任务中均被回收的首次尝试成功。",
+        "analysis": "两级回收为重复使用大型运载火箭提供了重要验证。五星考虑其对发射成本和频率的潜在影响，实际复飞次数与维护成本仍待验证。",
+        "url": "https://apnews.com/article/40de4c4b968b6d17f1c874b0c1ea680d"
+      },
+      {
+        "category": "科技",
+        "importance": 4,
+        "date": "2026-12-22 · 研究发布",
+        "title": "MIT 用 AI 调度电解槽以减少绿氢设备损耗",
+        "summary": "MIT 团队研究了结合实验与模拟训练的控制方法。在论文设定的比较中，材料退化比只考虑电价的模型减少约 60%。",
+        "sourceText": "MIT News 介绍，研究人员用强化学习控制电解槽运行，兼顾电价与材料损耗。约 60% 的降幅来自研究中的比较。",
+        "analysis": "绿氢设备需要适应波动的电力供应，控制策略可能延长设备寿命。实验条件下的降幅能否在不同工业装置上复现仍需验证。",
+        "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222"
+      },
+      {
+        "category": "科技",
+        "importance": 4,
+        "date": "2026-12-22 · 项目宣布",
+        "title": "Mistral 成立面向科研的 Discovery 团队",
+        "summary": "Mistral 宣布组建科研团队，计划与科研机构和企业合作开发开放模型与工具，并与 CERN 签署建设粒子物理模型的意向声明。",
+        "sourceText": "Mistral 称合作方包括 CNRS、INRIA、CERN、ASML 和 Samsung。与 CERN 的计划拟使用大量模拟碰撞数据训练专用模型。",
+        "analysis": "开放科研工具可能降低研究团队使用模型的门槛。当前主要是组织与合作计划，模型效果和开放范围要看后续交付。",
+        "url": "https://mistral.ai/news/mistral-discovery/"
+      },
+      {
+        "category": "科技",
+        "importance": 4,
+        "date": "2026-12-21 · 近期发布",
+        "title": "Claude Opus 和 Sonnet 5.6 发布",
+        "summary": "Anthropic 发布两款 5.6 模型，重点介绍编程、视觉分析和设计能力。公司称两款模型相对各自上一代维持价格水平。",
+        "sourceText": "Anthropic 表示，Opus 5.6 改善了复杂任务中的检查和视觉空间能力，Sonnet 5.6 面向高频工作。公司同时介绍了高风险领域的限制措施。",
+        "analysis": "对日常开发和文档处理用户具有直接参考价值。能力提升主要来自厂商评测，实际效果取决于具体任务。",
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+      },
+      {
+        "category": "科技",
+        "importance": 3,
+        "date": "2026-12-22 · 研究报道",
+        "title": "研究人员在芯片上实现多个时间晶体同步",
+        "summary": "研究团队在半导体芯片上布置最多三个微型陷阱，研究受激量子凝聚态之间的同步行为。结果发表于《自然·通讯》。",
+        "sourceText": "保罗·德鲁德研究所介绍，持续激光驱动下，陷阱中的凝聚态出现自发振荡。团队研究了多个时间晶体相互作用时的同步现象。",
+        "analysis": "这项工作为研究片上量子动力学提供了实验平台。应用于高速器件仍属于探索方向，距离实用产品有待验证。",
+        "url": "https://www.pdi-berlin.de/news-events/latest-news/synchronized-time-crystals-on-a-chip"
+      },
+      {
+        "category": "PS5",
+        "importance": 3,
+        "date": "2026-12-22 · 新演示",
+        "title": "《古墓丽影：亚特兰蒂斯遗产》公开希腊关卡演示",
+        "summary": "Game Informer 展示约十分钟希腊关卡画面。游戏计划于 2027 年 2 月 12 日登陆 PS5、PC 和 Switch 2 等平台。",
+        "sourceText": "DSOGaming 报道，新视频展示了希腊迈达斯宫一带的关卡。发行方此前确认游戏使用虚幻引擎 5，面向多个平台推出。",
+        "analysis": "视频有助于判断重制版的场景和探索节奏。发售日期仍是计划，部分亚洲地区日期可能不同。",
+        "url": "https://www.dsogaming.com/videotrailer-news/here-are-10-minute-of-new-gameplay-from-tomb-raider-legacy-of-atlantis/"
+      },
+      {
+        "category": "Switch",
+        "importance": 3,
+        "date": "2026-12-22 · 更新上线",
+        "title": "《降世神通：格斗游戏》5.0 为 Switch 2 加入跨平台联机",
+        "summary": "5.0 更新加入 Switch 2 跨平台联机、新角色 Tagah 和新场景等内容。报道指出，角色可在 12 月 27 日前免费领取。",
+        "sourceText": "Nintendo Life 根据发行方更新说明报道，补丁还调整角色平衡、界面和视觉效果。部分新场景与外观需要另行购买。",
+        "analysis": "跨平台联机有助于扩大匹配范围。免费领取有时间限制，地区和账户条件以商店页面为准。",
+        "url": "https://www.nintendolife.com/news/2026/12/avatar-legends-the-fighting-game-gets-switch-2-crossplay-new-dlc-character-and-much-more-in-patch-5-0"
+      },
+      {
+        "category": "PC",
+        "importance": 3,
+        "date": "2026-12-22 · 补丁发布",
+        "title": "《潜行者 2》2.1.5 修复崩溃并扩展模组功能",
+        "summary": "GSC 发布 2.1.5 更新，修复多项优先级较高的崩溃问题，并为模组作者增加自定义天气和地图标记等功能。",
+        "sourceText": "DSOGaming 整理的更新说明还提到，玩家可以在模组浏览器中屏蔽作者，相关模组将不再显示。",
+        "analysis": "对仍在游玩的玩家，稳定性修复值得关注。模组工具更新也扩大了社区可制作的内容范围。",
+        "url": "https://www.dsogaming.com/patches/stalker-2-update-2-1-5-released-full-patch-notes/"
+      },
+      {
+        "category": "Switch",
+        "importance": 2,
+        "date": "2026-12-22 · 免费内容",
+        "title": "《识质存在》Switch 2 上线泡面联动服装",
+        "summary": "Nintendo Life 报道，Capcom 的 Pragmata 联动服装包已在 Switch 2 eShop 免费提供，包含主角 Hugh 和 Diana 的主题服装。",
+        "sourceText": "联动以两种杯面口味为设计主题，合计提供四套外观。报道确认可通过 Nintendo 网站或 Switch 2 商店领取。",
+        "analysis": "这是面向现有玩家的免费外观更新，影响主要限于游戏角色的外观。领取情况以所在地区商店为准。",
+        "url": "https://www.nintendolife.com/news/2026/12/capcom-officially-reveals-pragmata-x-cup-noodle-diana-outfit"
+      },
+      {
+        "category": "破解与社区",
+        "importance": 2,
+        "date": "2026-12-19 · 近期社区动态",
+        "title": "《皇牌空战 8》出现 Denuvo 被破解的社区报道",
+        "summary": "DSOGaming 12 月 19 日报道，社区账号 voices38 声称破解了 PC 版的 Denuvo 保护。报道提到游戏 10 月 2 日登陆 PC。",
+        "sourceText": "消息来自媒体对社区发布的转述，尚未见发行方确认。报道未提供下载链接。",
+        "analysis": "这反映了社区对单机游戏保护机制的持续关注。声明的真实性、兼容性和安全性缺乏独立验证，不宜据此判断所有版本均可用。",
+        "url": "https://www.dsogaming.com/news/ace-combat-8-wings-of-theves-denuvo-cracked/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-22",
     "note": "今日精选 10 条。含 12 月 21 日消息、今日计划和仍有效的活动与背景，具体日期见各条记录。星级为编辑对影响范围的判断。",
     "items": [
