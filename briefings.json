@@ -1,7 +1,7 @@
 [
   {
     "date": "2026-12-23",
-    "note": "精选 10 条。优先整理 12 月 22 日消息，另补充 19 日社区动态和 21 日模型发布，日期与状态见各条记录。星级为编辑判断。",
+    "note": "精选 10 条。优先整理 12 月 22 日消息，补充 19 日社区动态和 21 日模型发布，日期与状态见各条记录。星级为编辑判断。",
     "items": [
       {
         "category": "科技",
@@ -44,16 +44,6 @@
         "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
       },
       {
-        "category": "科技",
-        "importance": 3,
-        "date": "2026-12-22 · 研究报道",
-        "title": "研究人员在芯片上实现多个时间晶体同步",
-        "summary": "研究团队在半导体芯片上布置最多三个微型陷阱，研究受激量子凝聚态之间的同步行为。结果发表于《自然·通讯》。",
-        "sourceText": "保罗·德鲁德研究所介绍，持续激光驱动下，陷阱中的凝聚态出现自发振荡。团队研究了多个时间晶体相互作用时的同步现象。",
-        "analysis": "这项工作为研究片上量子动力学提供了实验平台。应用于高速器件仍属于探索方向，距离实用产品有待验证。",
-        "url": "https://www.pdi-berlin.de/news-events/latest-news/synchronized-time-crystals-on-a-chip"
-      },
-      {
         "category": "PS5",
         "importance": 3,
         "date": "2026-12-22 · 新演示",
@@ -84,16 +74,6 @@
         "url": "https://www.dsogaming.com/patches/stalker-2-update-2-1-5-released-full-patch-notes/"
       },
       {
-        "category": "Switch",
-        "importance": 2,
-        "date": "2026-12-22 · 免费内容",
-        "title": "《识质存在》Switch 2 上线泡面联动服装",
-        "summary": "Nintendo Life 报道，Capcom 的 Pragmata 联动服装包已在 Switch 2 eShop 免费提供，包含主角 Hugh 和 Diana 的主题服装。",
-        "sourceText": "联动以两种杯面口味为设计主题，合计提供四套外观。报道确认可通过 Nintendo 网站或 Switch 2 商店领取。",
-        "analysis": "这是面向现有玩家的免费外观更新，影响主要限于游戏角色的外观。领取情况以所在地区商店为准。",
-        "url": "https://www.nintendolife.com/news/2026/12/capcom-officially-reveals-pragmata-x-cup-noodle-diana-outfit"
-      },
-      {
         "category": "破解与社区",
         "importance": 2,
         "date": "2026-12-19 · 近期社区动态",
@@ -102,6 +82,26 @@
         "sourceText": "消息来自媒体对社区发布的转述，尚未见发行方确认。报道未提供下载链接。",
         "analysis": "这反映了社区对单机游戏保护机制的持续关注。声明的真实性、兼容性和安全性缺乏独立验证，不宜据此判断所有版本均可用。",
         "url": "https://www.dsogaming.com/news/ace-combat-8-wings-of-theves-denuvo-cracked/"
+      },
+      {
+        "category": "科技",
+        "importance": 4,
+        "date": "2026-12-22 · 开始提供",
+        "title": "Kimi 发布面向日常任务的 K3.2 Flash",
+        "summary": "月之暗面宣布 K3.2 Flash，优先在自家应用提供，API 和开放权重计划随后推出。",
+        "sourceText": "PC Watch 报道，月之暗面 12 月 22 日公布小型模型 K3.2 Flash，重点强调速度和使用成本。开放权重与 API 的具体上线时间仍待后续公告。",
+        "analysis": "模型若能在常见任务中保持质量，可能降低批量使用智能体的成本。实际成本与效果需结合正式 API 和独立评测判断。",
+        "url": "https://pc.watch.impress.co.jp/docs/news/2166978.html"
+      },
+      {
+        "category": "破解与社区",
+        "importance": 3,
+        "date": "2026-12-22 · 社区声明",
+        "title": "PS5 14.23 固件的 ElNino 越狱项目公开",
+        "summary": "游戏社区媒体报道，开发者公开了面向 PS5 14.23 固件的 ElNino 项目。当前成熟度和兼容性仍需观察。",
+        "sourceText": "NextGenUpdate 12 月 22 日报道称，BreadJS 与 Ascend 公开了 ElNino，目标为 PS5 14.23 固件。报道将其描述为供非官方软件开发使用的早期进展。",
+        "analysis": "对关注主机自制软件的用户有参考价值。社区项目的发布声明不等于所有机型和功能都已独立验证，使用非官方软件也存在设备与账号风险。",
+        "url": "https://nextgenupdate.com/articles/519/ps5-1423-jailbreak-released-introducing-elnino"
       }
     ]
   },
