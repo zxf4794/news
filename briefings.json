@@ -1,5 +1,111 @@
 [
   {
+    "date": "2026-12-23",
+    "note": "今日精选 10 条，以 12 月 22 日重要动态及仍有价值的近期研究、游戏预告与有效活动为主。星级反映编辑判断，不代表成果已经成熟。",
+    "items": [
+      {
+        "category": "科技",
+        "importance": 5,
+        "date": "12 月 21 日 · 官方发布",
+        "title": "Claude Opus 5.6 与 Sonnet 5.6 发布",
+        "summary": "Anthropic 推出两款新模型，Opus 强调复杂编程、分析及交互式产物，Sonnet 面向更日常的代码、报告与审查任务；两款模型陆续进入 Claude Duet。",
+        "sourceText": "Anthropic 公告同时介绍 Claude 3D Builds，称新模型空间理解能力有所提升，并说明 Opus 此前曾因安全防护要求延迟公开。",
+        "analysis": "更高能力模型与更轻量日常模型搭配，可能降低工作流成本。厂商声称的提升仍需实际项目验证。",
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+      },
+      {
+        "category": "科技",
+        "importance": 4,
+        "date": "12 月 22 日 · 官方发布",
+        "title": "Kimi K3.2 Flash 面向低成本日常智能体任务",
+        "summary": "月之暗面发布 K3.2 Flash，具备百万 token 上下文与原生图像、视频输入，面向编程、推理和智能体任务。",
+        "sourceText": "官方介绍了文档处理、信息提取、浏览器任务及 Godot 4 可交互小场景的生成示例。",
+        "analysis": "对于大量重复任务，推理速度和成本与模型能力同样重要；复杂代码仍需要仔细测试与审查。",
+        "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash"
+      },
+      {
+        "category": "科技",
+        "importance": 4,
+        "date": "12 月 22 日 · 平台揭幕",
+        "title": "英矽智能在宜兴启用 AI 环肽研发自动化平台",
+        "summary": "英矽智能宣布建设的环肽研发设施启用，整合 Peptide42 设计工具与 LifeStar3 自动化活性验证实验室。",
+        "sourceText": "公司表示，平台希望建立环肽设计、实验验证的闭环，拓展代谢与免疫疾病相关药物研究。",
+        "analysis": "将候选分子设计与真实实验连接，比单纯生成分子更接近实际研发流程。新药疗效仍需要后续临床验证。",
+        "url": "https://insilico.com/news/pr508313574156a5fa73a8-yixing-ai-cyclic-peptide-lab"
+      },
+      {
+        "category": "科技",
+        "importance": 4,
+        "date": "12 月 22 日报道 · 12 月 17 日论文",
+        "title": "高温超导电子配对研究获得原子尺度证据",
+        "summary": "北大王健教授团队等通过扫描约瑟夫森隧穿技术，在铁基薄膜与铜基材料中获得支持 d 波配对的实验依据。",
+        "sourceText": "北京大学介绍，此研究于 12 月 17 日在线刊登于《科学》，将相位敏感测量推进到原胞尺度。",
+        "analysis": "该研究提供探究高温超导机理的新实验工具，但没有发现室温超导，距离实用材料还很远。",
+        "url": "https://news.pku.edu.cn/info/2881/3349281.htm"
+      },
+      {
+        "category": "科技",
+        "importance": 4,
+        "date": "12 月 22 日 · 试验与标准进展",
+        "title": "6G 研发进入第二阶段，武汉试验面向真实工厂场景",
+        "summary": "工信部相关消息称 6G 技术试验进入第二阶段，预计 2027 年上半年完成标准基础研究、2029 年上半年发布首版国际标准。",
+        "sourceText": "数字中国建设峰会网站介绍，试点将探索工业制造、沉浸式通信等应用；工厂试验已有相关安排。",
+        "analysis": "将通信、边缘计算和制造场景结合适合工业自动化，但标准时间表并非商用覆盖承诺。",
+        "url": "https://www.digitalchina.gov.cn/2026/xwzx/szkx/202612/t20261222_5406341.htm"
+      },
+      {
+        "category": "破解与社区",
+        "importance": 5,
+        "date": "12 月 22 日 · 公开初期版本",
+        "title": "PS5 14.22、14.23 固件越狱研究 ElNino 公开",
+        "summary": "BreadJS 和 Ascend 公开了 ElNino，开发者确认支持 PS5 14.22 和 14.23。社区出现初步成功与失败实测。",
+        "sourceText": "GBAtemp 报道首批结果不一致，现有材料没有确认成熟的游戏与自制软件兼容性。",
+        "analysis": "这是较新固件的重要突破，但不能视为稳定完整越狱；应关注后续兼容性和数据安全。",
+        "url": "https://gbatemp.net/threads/ps5-firmware-14-23-jailbreak-elnino-released-by-breadjs.687835/"
+      },
+      {
+        "category": "PS5",
+        "importance": 4,
+        "date": "12 月 21 日 · 游戏更新",
+        "title": "《潜行者2》PS5 正式加入社区 MOD 支持",
+        "summary": "《S.T.A.L.K.E.R. 2》2.1.5 更新向 PS5 开放官方游戏内 MOD 浏览与安装，同时扩展全平台 MOD 功能。",
+        "sourceText": "官方说明该更新开放更多游戏系统供创作者调整，并指出原版非 MOD 玩法不会因新自定义类型而改变。",
+        "analysis": "主机玩家可以通过官方渠道体验社区内容，扩展单机游戏寿命；具体 MOD 适配仍由作者维护。",
+        "url": "https://www.stalker2.com/news/mods-on-ps5-and-more-modding-news"
+      },
+      {
+        "category": "PS5",
+        "importance": 3,
+        "date": "12 月 21 日开始 · 活动进行中",
+        "title": "PlayStation Store 节日促销持续至 1 月 20 日",
+        "summary": "PlayStation 官方宣布数字商店节日促销，覆盖多种游戏和类型。部分作品可能提前退出促销。",
+        "sourceText": "官方公告称各地区优惠与商品时间不同，可在当地商店查看实际折扣。",
+        "analysis": "如果准备入手单机游戏，先核对自己区域的实际价格和版本，不必因活动名称立即购买。",
+        "url": "https://blog.playstation.com/2026/12/21/playstation-stores-holiday-sale-promotion-starts-december-21/"
+      },
+      {
+        "category": "Switch",
+        "importance": 3,
+        "date": "12 月 17 日公布 · 近期发售预告",
+        "title": "《英雄传说 界之轨迹Ⅱ》确定于 2027 年推出",
+        "summary": "Falcom 宣布《英雄传说 界之轨迹Ⅱ -Welcome to NO WORLD-》计划在 2027 年登陆 PS5、Switch 2 及 Steam。",
+        "sourceText": "官方将该作品定位为卡尔瓦德共和国篇的完结篇，具体日期尚未公布。",
+        "analysis": "对喜欢长篇日式单机 RPG 的玩家有意义；地区发行和中文支持需等待后续公告。",
+        "url": "https://www.falcom.co.jp/archives/252410"
+      },
+      {
+        "category": "PC",
+        "importance": 3,
+        "date": "12 月 18 日发布 · 近期预告",
+        "title": "《Muramasa: Revenant Blades》展示新故事玩法",
+        "summary": "Marvelous 与 Vanillaware 公布横版动作 RPG《Muramasa: Revenant Blades》更多实机画面，展示六篇故事中的两篇。",
+        "sourceText": "Gematsu 转述发行方信息，该作计划于 2027 年 2 月 4 日登陆 PS5、Switch 2、Switch 与 Steam。",
+        "analysis": "对于喜欢横版动作与刷装备成长的玩家值得关注，该条为此前发布的新作预告而非今日上线。",
+        "url": "https://www.gematsu.com/2026/12/muramasa-revenant-blades-the-tale-of-the-rebellion-the-devils-daughter-gameplay"
+      }
+    ]
+  },
+  {
     "date": "2026-12-22",
     "note": "今日精选 10 条。含 12 月 21 日消息、今日计划和仍有效的活动与背景，具体日期见各条记录。星级为编辑对影响范围的判断。",
     "items": [
