@@ -1,5 +1,111 @@
 [
   {
+    "date": "2026-12-24",
+    "note": "精选10条，以12月23日公布的消息及24日有效发售预告为主，补充12月21—22日有价值的研究进展；区分正式结果、实验和预告。星级为编辑判断。",
+    "items": [
+      {
+        "category": "科技",
+        "importance": 5,
+        "date": "2026-12-22 · 临床研究",
+        "title": "大模型驱动的超声机器人完成301人临床对照研究",
+        "summary": "IS-MAN把超声扫描、影像判断与报告生成连接起来，在医务人员监督下完成甲状腺检查；研究报告扫描成功率为91.7%。",
+        "sourceText": "《Nature Biomedical Engineering》刊登双中心前瞻性随机交叉诊断研究，对301名参与者进行分析。系统扫描成功率91.7%，扫描完整性及图像质量优于初级操作人员，采集相关的结节风险分层AUC为0.849。",
+        "analysis": "将AI从仅阅读影像推进到实际操作医疗设备，有望缓解部分标准化筛查的人员负担。五星着重潜在医疗可及性；该研究是监督下的临床试验，不能据此认定能独立替代医生或已普及。",
+        "url": "https://www.nature.com/articles/s41551-026-01856-8"
+      },
+      {
+        "category": "科技",
+        "importance": 4,
+        "date": "2026-12-23 · 研究发表",
+        "title": "中国团队展示可由AI决策改变结构的变形机器人",
+        "summary": "南方科技大学等团队发表能在多种结构之间重构的机器人研究，并开展室内外测试。",
+        "sourceText": "《Nature Communications》论文介绍可变构型机器人及由多模态大模型、几何推断和图神经网络组成的决策架构，并展示室内外实验。作者提出救援和环境巡检等潜在场景。",
+        "analysis": "改变身体形态使同一台机器人适应不同环境，而不是只靠更换末端工具。当前是实验系统，长期可靠性、成本和真实任务表现还需验证。",
+        "url": "https://www.nature.com/articles/s41467-026-80844-7"
+      },
+      {
+        "category": "科技",
+        "importance": 4,
+        "date": "2026-12-21 · 近期研究",
+        "title": "高能量一次性锂氟化碳电池体系实现可逆充放电",
+        "summary": "实验全固态电池正极实现840Wh/kg的电极质量比能量，并在1000次循环后保留75%容量。",
+        "sourceText": "《Nature Materials》论文报告通过调节氟化物反应实现可逆充放电，初始库仑效率99.6%；840Wh/kg按总电极质量计算，而非整电池或电池包质量。",
+        "analysis": "若这类材料能够扩大到厚电极及实际电芯，有机会改善便携设备续航。现在仍是实验室材料结果，不能直接等同于量产电池能量密度。",
+        "url": "https://www.nature.com/articles/s41563-026-02814-0"
+      },
+      {
+        "category": "科技",
+        "importance": 4,
+        "date": "2026-12-21 · 近期研究",
+        "title": "单光子级量子存储延长至42秒",
+        "summary": "研究者在晶体量子存储器中实现27.6秒的1/e寿命，并在42秒仍观察到高于1的信噪比。",
+        "sourceText": "《Nature Communications》发表的论文报告，研究使用掺铕晶体实现单光子级存储42秒；在5.6秒时，时间编码量子比特存储保真度为88.0±1.3%。",
+        "analysis": "更长的量子记忆有利于远距离量子网络中的同步和中继实验。但实验存储寿命不代表现成全球量子互联网，连接效率等工程指标仍重要。",
+        "url": "https://www.nature.com/articles/s41467-026-80188-2"
+      },
+      {
+        "category": "科技",
+        "importance": 4,
+        "date": "2026-12-21 · 开源预览",
+        "title": "Google GNM 开放可控制骨骼与表情的全身人体模型预览",
+        "summary": "GNM Body覆盖身体、头部和手部，可控制姿态与表情，并分离骨骼和软组织的人体形态。",
+        "sourceText": "Google GNM项目仓库在12月21日公布全身模型预览，属于开放的参数化3D人体模型生态；代码采用Apache 2.0许可。",
+        "analysis": "可为数字人、角色动画、视觉理解研究提供统一的身体表示，减少从零构建几何模型的工作。仍属研究预览，不是可直接使用的真人桌面AI伙伴。",
+        "url": "https://github.com/google/GNM"
+      },
+      {
+        "category": "科技",
+        "importance": 3,
+        "date": "2026-12-23 · 观点文章",
+        "title": "工业工程研究者提出将流程工厂描述为可验证的代码",
+        "summary": "研究者讨论如何用机器可读、可修改、可检查的设计表示，让智能体参与流程工业设计。",
+        "sourceText": "《Nature Chemical Engineering》刊登关于流程工厂工程与智能体AI的文章，提出用代码化工程描述、验证与工程师审批整合设计工作流。",
+        "analysis": "与制造业的软件数据模型和自动化审核直接相关，潜在价值是压缩反复修改设计的时间。它是一项观点和方法提案，并非已证明工厂工程从数年缩短到数周。",
+        "url": "https://www.nature.com/articles/s44286-026-00512-x"
+      },
+      {
+        "category": "破解与社区",
+        "importance": 4,
+        "date": "2026-12-23 · 开发者预告",
+        "title": "PS5 CLANKER 预告圣诞节发布，14.42兼容性尚未公开验证",
+        "summary": "开发者Jordy称计划在北京时间12月24日22时公布新方案，并宣称当前固件均可能支持；截至发稿尚无公开正式版。",
+        "sourceText": "VideoCardz报道，Jordy宣布CLANKER将于澳大利亚东部标准时间25日零点发布，声称涵盖当前固件；现有14.23方案仍处实验阶段。",
+        "analysis": "相比已经公开的早期方案，此公告意味着可能有更完整的自制软件支持。但发布计划不等同于成品，更不等同于稳定性；等待公开和独立实测，不将传言写成已破解。",
+        "url": "https://videocardz.com/newz/ps5-jailbreak-reaches-firmware-14-23-developers-claim-full-14-42-support-ahead-of-christmas"
+      },
+      {
+        "category": "PC",
+        "importance": 3,
+        "date": "2026-12-24 · 计划发售",
+        "title": "《雷电战机 Remix Collection》计划在Steam推出",
+        "summary": "三款经典街机纵版射击游戏集合，加入练习模式、连发选项、竖屏和CRT滤镜。",
+        "sourceText": "Steam官方商品页列出12月24日为计划发布日期，收录三款Raiden Fighters系列及日版、国际版内容。",
+        "analysis": "对于想体验传统街机弹幕和竖屏设计的玩家，这是一套值得留意的经典作品合集。具体解锁时间、售价及PC移植表现以正式发行版本为准。",
+        "url": "https://store.steampowered.com/app/4942400/RAIDEN_FIGHTERS_REMIX_COLLECTION/"
+      },
+      {
+        "category": "Switch",
+        "importance": 3,
+        "date": "2026-12-24 · 计划发售",
+        "title": "《Vivid World》计划登陆 Switch 与 Switch 2",
+        "summary": "《Vivid Knight》后续队伍构筑Roguelike，延续地牢探索与阵容成长玩法。",
+        "sourceText": "任天堂商品页列出Switch 2版日期为12月24日；日本商店也公布Switch版及拥有者的Switch 2版本升级购买安排。",
+        "analysis": "适合喜欢装备与队伍组合、短局重复挑战的玩家。两个主机版本的具体性能和当地售价需待实机及商店确认。",
+        "url": "https://www.nintendo.com/my/games/detail.html?id=70010000119728"
+      },
+      {
+        "category": "PS5",
+        "importance": 2,
+        "date": "2026-12-23 · 商店发行日",
+        "title": "《Merge Match March》推出主机版，三消结合战术RPG",
+        "summary": "通过匹配与升级武器生成队伍成员，指挥角色对抗怪物，支持离线游玩。",
+        "sourceText": "PlayStation英国商店列出12月23日发行，PS5版本支持离线；匹配三个武器形成单位，更多匹配可帮助升级单位。",
+        "analysis": "以三消交互组织战术战斗，是低门槛的策略养成选择。核心不是传统暗黑式装备掉落，不宜当作同类替代。",
+        "url": "https://store.playstation.com/en-gb/concept/10020436"
+      }
+    ]
+  },
+  {
     "date": "2026-12-23",
     "note": "精选 10 条。优先整理 12 月 22 日消息，补充 19 日社区动态和 21 日模型发布，日期与状态见各条记录。星级为编辑判断。",
     "items": [
