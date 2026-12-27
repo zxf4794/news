@@ -1,5 +1,111 @@
 [
   {
+    "date": "2026-12-27",
+    "note": "周日精选：优先整理12月26日至27日的实质动态，补充仍有效的节日优惠与近期科研、AI工具进展；日期、发布状态及证据范围分别标明。",
+    "items": [
+      {
+        "category": "科技",
+        "importance": 5,
+        "date": "2026-12-26 · 开放权重",
+        "title": "蚂蚁百灵发布 Ling-3.3-flash 多模态模型",
+        "summary": "保持5600亿总参数及250亿激活参数规模，进一步提升复杂工作流和科学推理能力。",
+        "sourceText": "inclusionAI 的官方模型卡公布了 MIT 许可的 Ling-3.3-flash，支持文字、图片、视频及100万 token 上下文。模型卡报告 Artificial Analysis Intelligence Index v5.1.1 由上一代30提升到41，AutomationBench-AA 由64.4提升至78.7。",
+        "analysis": "在相同总参数规模下改善任务表现值得关注，但基准不等于实际业务成功率。模型仍需多张数据中心显卡部署，单张16GB游戏显卡不能直接完整运行。",
+        "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+      },
+      {
+        "category": "科技",
+        "importance": 4,
+        "date": "2026-12-27 · 北京时间，额度发放中",
+        "title": "Codex 圣诞期间第二次额外额度重置启动",
+        "summary": "Codex负责人公布第二次重置安排，实际到账以各账户的使用量页面为准。",
+        "sourceText": "OpenAI 的 Codex 负责人 Thibault Sottiaux（Tibo）此前宣布第二次额度重置预计最晚于美西12月26日16时进行。其公开帖的可访问镜像显示，北京时间27日06:21他表示预计约15分钟完成；评论区仍有部分 Plus 用户反馈未到账。",
+        "analysis": "对于正在用 Codex 开发游戏和本地AI的用户，这是较实用的短期消息；不是永久提高日常使用上限，不能保证每个账户已完成重置。",
+        "url": "https://teapawt.net/thsottiaux/status/2136950577896870018"
+      },
+      {
+        "category": "科技",
+        "importance": 4,
+        "date": "2026-12-25 · 建设启动",
+        "title": "全国一体化科研算力互联互通行业节点启动建设",
+        "summary": "中国科技云联合17家科研单位，计划打通跨地区、跨机构和跨架构的科研算力资源。",
+        "sourceText": "据中国科学院12月25日公告，科研行业节点建设启动会在成都召开。由计算机网络信息中心牵头，覆盖京津冀、长三角、粤港澳、成渝等地区，面向生态、交通、医药健康等领域建设算力互联和调度基础设施。",
+        "analysis": "改善已有算力资源的共享与利用率，有助于计算量大的科学仿真和AI科研。当前是建设启动，并非全国科研算力已经实现无缝互通。",
+        "url": "https://www.cas.cn/yx/202612/t20261225_5127408.shtml"
+      },
+      {
+        "category": "科技",
+        "importance": 4,
+        "date": "2026-12-26 · 签约报道",
+        "title": "浙江三澳核电签署首笔零碳电力批发交易",
+        "summary": "核电环境属性将随交易电量通过零碳电力证书划转，支持制造企业低碳供应链管理。",
+        "sourceText": "第一财经12月26日报道，三澳核电25日在杭州签约首笔电力批发交易，电力将通过浙能能服供应吉利部分用电企业。国家有关部门12月7日发布通知，2027年起对核电核发零碳电力证书，证书待核发后划转。",
+        "analysis": "可追溯的环境属性有助于制造业核算产品碳足迹和采购清洁电力。此次关键变化是市场化交易制度，不是核电发电技术突破，也不代表证书已完成划转。",
+        "url": "https://www.yicai.com/news/103508058.html"
+      },
+      {
+        "category": "科技",
+        "importance": 4,
+        "date": "2026-12-22 · 研究发布（近期背景）",
+        "title": "中科院声学所提出低计算量高保真神经声码器",
+        "summary": "使用混合精度与1位神经网络，在尽量保持重建音质的同时降低理论计算和存储成本。",
+        "sourceText": "声学所12月22日公布 BiVoC 研究，将敏感模块保留全精度、计算密集模块二值化，并采用频谱分区与分解方法。研究团队报告其音频重建质量接近全精度声码器，成果发表于 IEEE Transactions on Audio, Speech and Language Processing。",
+        "analysis": "端侧语音合成、音频编解码及便携设备可能因此更高效；实际延迟和能耗仍需在不同手机、电脑及芯片上验证，也不等同于完整的实时语音智能体。",
+        "url": "https://ioa.cas.cn/kychg/kyjz/202612/t20261222_8327901.html"
+      },
+      {
+        "category": "科技",
+        "importance": 4,
+        "date": "2026-12-23 · 已发布（近期工具）",
+        "title": "ChatGPT Work 和 Codex 新增 Sound 音频生成能力",
+        "summary": "通过文字指令为动画、游戏及视频生成原创声效、环境声、器乐和朗读音频。",
+        "sourceText": "OpenAI 12月23日公开 Sound 系统说明，列出声音效果、环境音、器乐音乐和由用户提供脚本的语音等用途，向 Go 及以上付费套餐提供。官方说明这是生成新音频的功能，并非直接编辑已有录音的模型。",
+        "analysis": "对独立游戏开发者，可减少制作原创环境声和简单声效的成本。仍需进行素材筛选、混音和实际项目测试，不能据此认为AI已能自动制作完整游戏。",
+        "url": "https://deploymentsafety.openai.com/sound/introduction"
+      },
+      {
+        "category": "科技",
+        "importance": 4,
+        "date": "2026-12-27 · 新技术质疑，北京时间",
+        "title": "INTACT-Zero 受到基于已有仿真与真机实验的技术质疑",
+        "summary": "一份详细的公开分析要求补充训练、推理和泛化实验，既有结果并不能证明通用JEPA已被解决。",
+        "sourceText": "INTACT-Zero 仓库第18号议题在北京时间27日02:38公开。其中引用 InSpatio-R2S2R 12月14日论文表3：较早的约1800万参数 INTACT 在真机常规条件、光照变化、新物体上的成功率分别为80.7%、43.2%、50%；π0.5 对照为92%、88.6%、80%。作者随后致谢，未回答技术问题。",
+        "analysis": "旧实验暴露了泛化挑战，但它不是12月23日新演示使用模型的独立复现，不能直接证伪新成果。仍应等待新论文、权重、完整测试协议与独立验证。",
+        "url": "https://github.com/Roboparty/INTACT-Zero/issues/18"
+      },
+      {
+        "category": "PS5",
+        "importance": 3,
+        "date": "2026-12-21 · 促销仍有效",
+        "title": "PlayStation Store 假日特卖持续至1月20日",
+        "summary": "岁末数字版游戏促销仍在进行，具体商品和优惠按地区及批次变化。",
+        "sourceText": "PlayStation 官方博客确认假日促销从12月21日开始，整体持续至2027年1月20日；部分游戏可能提前退出或发生价格调整，需以对应地区商店商品详情为准。",
+        "analysis": "想补齐单机作品可以利用这段活动时间比较价格；不应把某地区折扣直接当作港服或所有版本的折扣。",
+        "url": "https://blog.playstation.com/2026/12/21/playstation-stores-holiday-sale-promotion-starts-december-21/"
+      },
+      {
+        "category": "Switch",
+        "importance": 3,
+        "date": "2026-12-24 · 正式发售",
+        "title": "开罗《Fashion Mall Story》推出 Switch 2 版",
+        "summary": "像素商场经营游戏新增Switch 2显示和控制优化，支持电视模式4K及简体中文。",
+        "sourceText": "任天堂官方美区商品页显示12月24日发售，游戏内容仍为经营商场、设计服装及吸引顾客；Switch 2版扩大显示范围、改善像素画面，支持电视模式4K和Joy-Con 2鼠标操作，支持单人及简体中文。",
+        "analysis": "适合偏爱低负担经营养成和掌机碎片时间的玩家。升级重点是显示和操作，官方明确未增加游戏内容。",
+        "url": "https://www.nintendo.com/US/store/products/fashion-mall-story-nintendo-switch-2-edition-switch-2/"
+      },
+      {
+        "category": "PC",
+        "importance": 3,
+        "date": "2026-12-25 · 正式发售",
+        "title": "《下班地下城》上线 Steam，桌面挂机刷宝",
+        "summary": "可把像素地下城放在屏幕边缘，让冒险队自动打怪、刷装备，支持离线奖励和简体中文。",
+        "sourceText": "Steam 商店确认 DFarm 的 After-Hours Dungeon 于12月25日发售，包含职业切换、技能搭配、装备、Boss和离线奖励。页面提供试玩版、简体中文和单人模式。此次查询仅有2条用户评价，样本不足。",
+        "analysis": "其设计很适合不想长时间坐着刷图又喜欢装备掉落的玩家，但属于桌面挂机玩法，非传统手柄操控ARPG。可先试玩，暂不以极少的评价判断成熟度。",
+        "url": "https://store.steampowered.com/app/5685630/%E4%B8%8B%E7%8F%AD%E5%9C%B0%E4%B8%8B%E5%9F%8E/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-26",
     "note": "圣诞次日精选：新增进展及近期重要背景均注明原始日期，区分中试、实验、合作计划和正式发布。",
     "items": [
