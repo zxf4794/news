@@ -1,5 +1,111 @@
 [
   {
+    "date": "2026-12-28",
+    "note": "周一精选：优先12月27日至28日实质更新，补充尚未收录的近期科研与有效游戏资讯；预告、实验与正式发布均明确标注。",
+    "items": [
+      {
+        "category": "科技",
+        "importance": 5,
+        "date": "2026-12-28 · 作者回应，北京时间",
+        "title": "孙俊涵确认旧 INTACT 论文训练与测试数据同源",
+        "summary": "公开原始数据划分清单，确认185个源演示均出现在训练、验证和测试集。",
+        "url": "https://github.com/zju3dv/INTACT-JEPA/issues/21#issuecomment-8132647258",
+        "sourceText": "作者承认附录K按回放轨迹而非源演示划分数据，并公布原始清单。重新核算清单：训练14948条、验证1868条、测试1869条，测试轨迹ID不与训练重合，但全部1869条测试轨迹均与训练集共享源演示。作者同时指出旧模型82.89%对42.11%的对照是在熟悉演示的新回放上取得。",
+        "analysis": "旧实验不能据此证明对全新演示的泛化；这是一项有明确数据支撑的局限确认，不是12月23日 INTACT-Zero 新模型被证伪。新模型仍需权重、训练代码及独立复现。"
+      },
+      {
+        "category": "科技",
+        "importance": 4,
+        "date": "2026-12-27 · 官方数据报道",
+        "title": "我国日均大模型词元调用量超过1200万亿",
+        "summary": "截至11月底，日均词元量较6月500万亿增长逾一倍。",
+        "url": "https://www.nda.gov.cn/sjj/swdt/mtsy/1227/20261227102329184220824_mobile.html",
+        "sourceText": "国家数据局转载人民日报报道，截至2026年11月底日均词元调用量超过1200万亿，2024年初为1000亿，今年6月为500万亿；有关部门将推进词元计量计费与质量评测标准。",
+        "analysis": "反映AI调用规模快速扩大，为算力和能源需求提供侧面信号；词元数量不能直接换算成用户人数、算力需求或产业收益。"
+      },
+      {
+        "category": "科技",
+        "importance": 4,
+        "date": "2026-12-27 · 量产报道",
+        "title": "优必选累计下线5000台工业人形机器人",
+        "summary": "柳州工厂从第1000台到第5000台用时约一年，涵盖多种工业机器人产品。",
+        "url": "https://finance.eastmoney.com/a/202612273965177420.html",
+        "sourceText": "上证报12月27日引述优必选披露，截至26日工业人形机器人累计下线逾5000台，涉及Walker S等系列。其柳州万台级规划产能工厂于9月投产，企业报告与汽车制造、物流、半导体等行业合作。",
+        "analysis": "生产规模是具身智能从样机走向应用的重要观察指标，不过累计下线不等同于已交付或全部投入稳定生产，也不能直接推断替代工人数量。"
+      },
+      {
+        "category": "科技",
+        "importance": 3,
+        "date": "2026-12-27 · 首发预告",
+        "title": "智元预告12月29日发布超拟人机器人 NORA",
+        "summary": "预告定位为具身偶像，将于29日14:30首发。",
+        "url": "https://m.ithome.com/mip/html/1048237.htm",
+        "sourceText": "IT之家报道智元12月27日预告 NORA，主打超拟人、高阶智能和具身偶像定位。详细硬件、实际交互表现、售价及商业化安排尚未公布。",
+        "analysis": "对写实人形AI和陪伴交互值得关注，但发布预告并不意味着已可购买、能长期自主陪伴或替代手机。"
+      },
+      {
+        "category": "科技",
+        "importance": 4,
+        "date": "2026-12-22 · 开放权重（近期背景）",
+        "title": "英伟达 Dory2.0 4B 让小模型按需要重复思考",
+        "summary": "可使用同一套40亿参数权重进行1至4次内部循环，调节推理计算量。",
+        "url": "https://research.nvidia.com/labs/nemotron/dory2.0/",
+        "sourceText": "NVIDIA研究团队报告，从一次增加到四次循环，AIME25成绩74.8升至94.6，SWE-bench Verified从47.1升至65.5。权重提供BF16、NVFP4和GGUF格式；内部计算增加但参数不增加。",
+        "analysis": "小模型按任务难度弹性增加计算，对16GB显存的本地AI有研究价值。数字为开发者测试，并非独立复现，也不意味着每次回答更快或所有任务都优于大模型。"
+      },
+      {
+        "category": "科技",
+        "importance": 4,
+        "date": "2026-12-17 · 技术报告（12月27日近期报道）",
+        "title": "英国 FastNet v2 改善 AI 天气预测的细节保留",
+        "summary": "训练目标同时衡量不同空间尺度的误差，避免模型仅靠平滑画面改善统计分数。",
+        "url": "https://www.metoffice.gov.uk/blog/2026/preserving-weather-patterns-across-scales-with-fastnet-v2",
+        "sourceText": "英国气象局与Alan Turing Institute联合开发FastNet 2.0，利用小波变换训练，支持降水总量预测。官方报告在2023年数据评估中，相对于现行业务全球模式，在模型涵盖的变量上总体均方根误差约改善13%。",
+        "analysis": "有望增强灾害天气、交通、农业和风光电调度的预测辅助能力。比较仅覆盖部分业务变量，不代表已全面替代物理天气模型。"
+      },
+      {
+        "category": "破解与社区",
+        "importance": 4,
+        "date": "2026-12-27 · 社区发布（北京时间）",
+        "title": "PS5 14.xx 自制软件兼容性继续改善，14.23稳定性待验证",
+        "summary": "Kstuff-NG v1.06 纳入14.xx固件支持；部分固件仍缺充分的独立稳定性测试。",
+        "url": "https://www.biteyourconsole.net/2026/12/27/rilasciato-kstuff-ng-v1-06-con-supporto-per-ps4-e-ps5-fino-al-firmware-14-42-fpkg-e-correzioni/",
+        "sourceText": "12月27日社区媒体报道，Kstuff-NG v1.06纳入14.xx系列固件支持，包括14.23。开发团队表示部分固件测试量仍较少，14.23休眠恢复修复未确认，近期用户反馈仍有应用崩溃。",
+        "analysis": "公开支持不等同成熟稳定版本。14.23的长期运行及休眠恢复仍欠缺充分实测，暂不建议把实验状态当成日常可靠方案。"
+      },
+      {
+        "category": "PS5",
+        "importance": 3,
+        "date": "2026-12-22 · 年末回顾（近期背景）",
+        "title": "PlayStation 官方回顾2026年新增的10款经典游戏",
+        "summary": "为经典游戏爱好者提供年末选玩清单，其中包括《洛克人X Command Mission》和《鬼武者》系列。",
+        "url": "https://blog.playstation.com/2026/12/22/10-playstation-ps-plus-classics-added-in-2026-worth-revisiting/",
+        "sourceText": "PlayStation 博客整理了2026年PS Plus Classics目录增加的经典作品，提及洛克人X Command Mission的回合制角色扮演玩法，以及鬼武者系列的动作冒险。该列表面向Premium会员，实际目录按地区有所不同。",
+        "analysis": "适合想找成熟复古单机作品的玩家；这是可用目录回顾，而非新作发售。"
+      },
+      {
+        "category": "Switch",
+        "importance": 3,
+        "date": "2026-12-28 · 新年特卖开始",
+        "title": "任天堂新加坡等地区 eShop 开启新年特卖",
+        "summary": "活动计划持续至2027年1月11日，包含Minecraft Dungeons II等冒险和刷宝作品。",
+        "url": "https://www.nintendo.com/sg/news/article/6BQSVqezo0paEmDYkZcu3m",
+        "sourceText": "任天堂12月25日预告12月28日至1月11日的特卖，列出Minecraft Dungeons II、巫师3重制版、Final Fantasy Resonance等首次参与本次活动的作品。各游戏结束时间可能不同。",
+        "analysis": "玩家可用来补充适合掌机的成熟游戏；具体价格与是否参与促销需查看自己账号地区，不将新加坡折扣视作港服折扣。"
+      },
+      {
+        "category": "PC",
+        "importance": 3,
+        "date": "2026-12-26 · 开发更新",
+        "title": "《Dragonhold》更新手柄支持与语言选项",
+        "summary": "骑龙动作刷宝ARPG公布开发进展，增加语言、扩展PC手柄支持并修复崩溃。",
+        "url": "https://store.steampowered.com/app/1510330/Dragonhold/",
+        "sourceText": "Steam商店列出12月26日开发更新，提及新增8种语言、扩展控制器支持和修复部分崩溃。游戏主打骑龙探索、角色装备、动作战斗，支持单人与可选合作。",
+        "analysis": "玩法有刷宝与养成潜力，对手柄玩家的支持正在改善；仍处于抢先体验，尚不符合偏好成熟正式版的玩家的全部要求。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-27",
     "note": "周日精选：优先整理12月26日至27日的实质动态，补充仍有效的节日优惠与近期科研、AI工具进展；日期、发布状态及证据范围分别标明。",
     "items": [
