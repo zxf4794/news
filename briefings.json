@@ -1,5 +1,111 @@
 [
   {
+    "date": "2026-12-29",
+    "note": "周二精选：核实12月28日前后的产业、科研与社区进展；节日前后新作资讯较少，补充未收录的近期研究和1月明确发售预告。实验、量产、临床与商业发售分别标明状态。",
+    "items": [
+      {
+        "category": "科技",
+        "importance": 5,
+        "date": "2026-12-27 · 企业公告（近期进展）",
+        "title": "SK海力士宣布启动 HBM4E 高带宽内存量产",
+        "summary": "首批8层32GB产品投入量产，厂商称单引脚速率超过16Gbps、能效提高20%以上。",
+        "url": "https://news.skhynix.com/cn/mass-production-hbm4e/",
+        "sourceText": "SK海力士公布下一代AI加速器内存HBM4E已完成开发，并提前开始8层32GB产品量产。此前6月已向客户送样12层48GB版本。企业表示将根据客户需求扩大产量。",
+        "analysis": "内存带宽与能耗是数据中心AI的重要瓶颈。量产是供应链进展，但不等于消费级显卡立即降价，也不能直接推导出模型推理成本下降幅度。"
+      },
+      {
+        "category": "科技",
+        "importance": 4,
+        "date": "2026-12-25 · 研究成果（近期背景）",
+        "title": "中科院电介质薄膜同时提升储能密度和效率",
+        "summary": "研究报告可恢复储能密度181.3 J/cm³，储能效率91.2%。",
+        "url": "https://www.cas.cn/syky/202612/t20261224_5127264.shtml",
+        "sourceText": "中科院合肥物质科学研究院利用铋层状材料的结构特性，调节薄膜极化与载流子输运，在实验中缓解储能密度与效率之间的制约；成果发表于Nature Energy。",
+        "analysis": "电容储能材料有望改善电力电子设备的功率密度与损耗。结果针对实验薄膜，并非动力电池能量密度，也未证明量产器件的使用寿命或成本。"
+      },
+      {
+        "category": "科技",
+        "importance": 4,
+        "date": "2026-12-26 · 发布（12月27日报道）",
+        "title": "Neocambrian 公布千小时双手操作机器人训练数据",
+        "summary": "Motive无线手持夹爪记录人类操作，公开数据集共约2.7万条轨迹、覆盖256项任务。",
+        "url": "https://robotics.world/news/neocambrian-motive-wireless-gripper-umi-dataset",
+        "sourceText": "Robotics.world报道，Neocambrian AI在12月26日公布Motive并开放此前未发布的约900小时训练数据。完整集合据数据卡含1002小时、27073条轨迹和15种环境。夹爪能够在不使用机器人本体的情况下记录操作示范。",
+        "analysis": "具身智能缺少高质量动作数据，低门槛采集手段可能降低训练成本。数据开放本身不等于具备自主任务泛化能力，仍需训练和实机验证。"
+      },
+      {
+        "category": "科技",
+        "importance": 4,
+        "date": "2026-12-24 · 预印本（12月28日关注）",
+        "title": "LeanRetarget 简化人手动作向机器人灵巧手的迁移",
+        "summary": "研究人员报告50条手物交互仿真序列全部成功，训练时间约为强化学习基线的十分之一。",
+        "url": "https://arxiv.org/abs/2612.40583",
+        "sourceText": "研究团队提出先构建符合机器人几何结构与执行器动力学的动作参考，再让强化学习专注接触交互和误差修正。预印本在DexRetargetBench的50条模拟序列中报告100%成功率，并报告相对基线约10倍速度提升。",
+        "analysis": "比单纯堆大模型更充分利用机械结构和动力学知识，可能降低机器人学习难度。当前证据限于仿真基准，不代表真机、未知物体或全部操作任务已经解决。"
+      },
+      {
+        "category": "科技",
+        "importance": 3,
+        "date": "2026-12-25 · 研究项目公告（12月28日报道）",
+        "title": "Sakana AI 获日本 NEDO 具身智能模型研发项目支持",
+        "summary": "计划自研智能体语言模型及利用真实世界数据的世界模型，并以AI辅助研究流程。",
+        "url": "https://sakana.ai/nedo-sawara/",
+        "sourceText": "Sakana AI公告获选日本经产省和NEDO项目，将从预训练开始开发面向智能体的语言模型和物理世界模型；先在中小模型上验证训练与评价方法，再逐步扩展至大模型。计划公开评测方法与基准研究。",
+        "analysis": "语言模型与世界模型并行发展是值得观察的技术方向，但这次是研发计划而非交付新模型；不能据此判断本地机器人已经能自主完成复杂任务。"
+      },
+      {
+        "category": "科技",
+        "importance": 4,
+        "date": "2026-12-23 · 临床研究进展（近期补充）",
+        "title": "Neuralink 完成 LINK 关键性临床试验首例植入",
+        "summary": "新试验将评估渐冻症患者能否借脑机接口控制数字设备、改善日常自主性。",
+        "url": "https://neuralink.com/updates/neuralink-completes-first-surgery-of-link-pivotal-study/",
+        "sourceText": "Neuralink公告称，LINK关键性试验首位参与者在迈阿密大学相关团队完成植入手术，该中心此前已完成10例早期可行性研究植入。新研究将评估设备控制能力与日常使用效果。",
+        "analysis": "关键性临床阶段是侵入式脑机接口走向潜在医疗应用的重要步骤。首例手术完成不是疗效已证实或产品上市，更不代表可以任意思维读写。"
+      },
+      {
+        "category": "PS5",
+        "importance": 3,
+        "date": "2027-01-26 · 已公布发售预告",
+        "title": "《极限竞速：地平线6》PS5版将在1月26日发售",
+        "summary": "官方确认普通版1月26日、高级版1月21日提前体验；首个扩展以冲绳为背景。",
+        "url": "https://support.forza.net/hc/en-us/articles/56161269430675-Forza-Horizon-6-on-PlayStation-5-FAQ",
+        "sourceText": "Forza官方FAQ确认PS5发售计划与Xbox、Steam之间的游戏进度及内容支持。PS5首次启动需关联Microsoft账号；高级版提前体验5天。",
+        "analysis": "作为已在其他平台上线的开放世界赛车游戏，PS5移植值得提前安排；不是今日发售或今日新公布，PS5版性能与实际体验仍需等发售后测试。"
+      },
+      {
+        "category": "Switch",
+        "importance": 3,
+        "date": "2027-01-28 · 已公布发售预告",
+        "title": "《密特罗德 绝境嗜生》1月28日登陆Switch 2",
+        "summary": "萨姆斯的新作是2D动作冒险，任天堂确认标准版、特别版及amiibo同步发售。",
+        "url": "https://www.nintendo.com/tw/topics/article/1TrKPUnUJKUIw4N8NN8iXy",
+        "sourceText": "任天堂官方繁体中文公告列明《密特罗德 绝境嗜生》Nintendo Switch 2独占发售日期为2027年1月28日，数字版接受预购。",
+        "analysis": "偏爱《恶魔城月下》一类横版探索的玩家可留意本作；它仍是发售预告，尚无正式版评价。"
+      },
+      {
+        "category": "PC",
+        "importance": 3,
+        "date": "2027-01-19 · 1.0预告；冬促至2027-01-04",
+        "title": "《泰坦之旅2》正式版加入最终章节和终局刷宝玩法",
+        "summary": "开发商确认1月19日推出1.0，Kaos系统可通过提升挑战换取更丰厚奖励。",
+        "url": "https://thqnordic.com/news/the-road-to-1-0-titan-quest-ii-unveils-its-final-campaign-chapter-endgame-systems-and-more",
+        "sourceText": "THQ Nordic在12月17日公布正式版内容：新增最终剧情章节及Kaos Curses和Kaos Surges终局系统，可以获得强化护符和遗物的材料。官方同时公布截至1月4日的Steam冬季优惠。",
+        "analysis": "对喜欢传统刷装备的玩家，这是1月较值得关注的作品。不过PC当前仍为抢先体验，若在意系统完整度可等正式版与评价。"
+      },
+      {
+        "category": "破解与社区",
+        "importance": 3,
+        "date": "2026-12-28 · 社区演示，未公开发布",
+        "title": "Switch 2 社区展示实验性 PC 游戏本地运行原型",
+        "summary": "Ounce86的开发者公布视频，展示数款x86-64 PC游戏在Switch 2上直接运行，尚未发布可供验证的版本。",
+        "url": "https://www.tomshardware.com/video-games/nintendo/unreleased-nintendo-switch-2-homebrew-said-to-put-pc-games-on-the-console-ounce86-runs-linux-with-windows-and-x86-translation-layers-to-play-various-3d-titles-smoothly",
+        "sourceText": "Tom's Hardware于12月28日报道开发者PLK展示Ounce86原型，项目与Linux及PC软件兼容技术有关；演示涉及Portal 2等作品，未公布正式发布日期或完整性能测试。",
+        "analysis": "有趣的移植与兼容研究，但不代表普通Switch 2用户有成熟可用的PC游戏环境，更不代表系统级稳定自制软件支持已经实现。PS5 14.23目前同样缺充分的稳定性验证。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-28",
     "note": "周一精选：优先12月27日至28日实质更新，补充尚未收录的近期科研与有效游戏资讯；预告、实验与正式发布均明确标注。",
     "items": [
